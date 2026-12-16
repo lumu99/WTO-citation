@@ -1,8 +1,6 @@
 <a id="top"></a>
 
-<p align="center">
-  <img src="results/figures/logo/logo.png" alt="WTO Citation Research Workbench" width="112">
-</p>
+![WTO citation analysis workflow banner](docs/images/readme_banner.png)
 
 <h1 align="center">⚖️ WTO precedent citation function classification</h1>
 
