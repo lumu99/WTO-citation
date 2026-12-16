@@ -1,0 +1,35 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets, editor state, and assistant-generated editing artifacts
+.env
+.env.*
+.vscode/
+.codex-ppt-edit/
+~$*.docx
+
+# Private process notes and non-submission drafts
+docs/status/
+docs/tasks/
+docs/source/
+docs/interfaces/
+docs/decisions/
+deliverables/presentation/
+deliverables/report/
+deliverables/video/README.md
+
+# Generated model cache (rebuildable)
+src/demo/artifacts/
+
+# Presentation and project-book formats are not part of this repository
+*.pptx
+*.docx
+
+# Videos may be added only after removing names, notifications, and other identifiers.
+*.mp4
+!deliverables/video/*.mp4
+

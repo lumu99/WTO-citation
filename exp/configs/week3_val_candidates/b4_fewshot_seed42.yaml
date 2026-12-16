@@ -1,0 +1,15 @@
+name: b4_fewshot
+data:
+  gold:
+  - data/annotations/gold/gold_trainval_only_v3_v1.jsonl
+  prelabel: []
+  prelabel_weight: 1.0
+fewshot:
+  shots_per_class: 2
+  max_new_tokens: 8
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  max_len: 1024
+  truncation: stride_symmetric
+training:
+  class_weight: none

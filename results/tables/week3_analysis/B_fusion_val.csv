@@ -1,0 +1,10 @@
+backbone,seed,early_model,late_model,macro_f1_early,macro_f1_late,delta_late_minus_early,support,source
+bert,42,b3_early_bert,b3_late_bert,0.175238,0.323810,0.148571,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+bert,1,b3_early_bert,b3_late_bert,0.177358,0.323810,0.146451,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+bert,2,b3_early_bert,b3_late_bert,0.177358,0.333143,0.155785,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+roberta,42,b3_early_roberta,b3_late_roberta,0.177358,0.323810,0.146451,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+roberta,1,b3_early_roberta,b3_late_roberta,0.177358,0.323810,0.146451,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+roberta,2,b3_early_roberta,b3_late_roberta,0.179048,0.323810,0.144762,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+legalbert,42,b3_early_legalbert,b3_late_legalbert,0.236190,0.323810,0.087619,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+legalbert,1,b3_early_legalbert,b3_late_legalbert,0.236190,0.332593,0.096402,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+legalbert,2,b3_early_legalbert,b3_late_legalbert,0.177358,0.323810,0.146451,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv

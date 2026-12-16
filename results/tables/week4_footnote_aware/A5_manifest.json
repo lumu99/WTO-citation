@@ -1,0 +1,96 @@
+{
+  "experiment": "A5 footnote-aware input",
+  "seeds": [
+    42,
+    1,
+    2024
+  ],
+  "primary_seed": 42,
+  "train_rows": 236,
+  "val_rows": 59,
+  "augmentation": "footnote anchors: context_window + '\\n\\n' + footnote block text",
+  "augmentation_stats": {
+    "train": {
+      "total": 236,
+      "footnote": 123,
+      "augmented": 123,
+      "failed": 0,
+      "body": 113
+    },
+    "val": {
+      "total": 59,
+      "footnote": 32,
+      "augmented": 32,
+      "failed": 0,
+      "body": 27
+    }
+  },
+  "unchanged": [
+    "labels",
+    "split",
+    "feature groups",
+    "tfidf settings",
+    "class weights"
+  ],
+  "deterministic_across_seeds": {
+    "b0_logreg|base_input": true,
+    "b0_logreg|footnote_aware": true,
+    "b1_tfidf_svm|base_input": true,
+    "b1_tfidf_svm|footnote_aware": true
+  },
+  "val_flips_per_seed": {
+    "1|b0_logreg": 12,
+    "1|b1_tfidf_svm": 11,
+    "42|b0_logreg": 12,
+    "42|b1_tfidf_svm": 11,
+    "2024|b0_logreg": 12,
+    "2024|b1_tfidf_svm": 11
+  },
+  "doc_cluster_bootstrap": {
+    "n_boot": 2000,
+    "boot_seed": 20261207,
+    "primary_seed_rows": {
+      "b0_logreg": {
+        "model": "b0_logreg",
+        "seed": 42,
+        "n_docs": 5,
+        "n_rows": 59,
+        "n_boot": 2000,
+        "base_macro_f1": 0.351,
+        "aware_macro_f1": 0.3893,
+        "delta_point": 0.0382,
+        "delta_mean": 0.0319,
+        "delta_ci95": [
+          -0.0489,
+          0.0691
+        ],
+        "share_resamples_delta_le_0": 0.1165
+      },
+      "b1_tfidf_svm": {
+        "model": "b1_tfidf_svm",
+        "seed": 42,
+        "n_docs": 5,
+        "n_rows": 59,
+        "n_boot": 2000,
+        "base_macro_f1": 0.2601,
+        "aware_macro_f1": 0.2112,
+        "delta_point": -0.0489,
+        "delta_mean": -0.0468,
+        "delta_ci95": [
+          -0.0753,
+          0.0
+        ],
+        "share_resamples_delta_le_0": 1.0
+      }
+    }
+  },
+  "inputs_sha256": {
+    "gold_trainval_only_v3_v1.jsonl": "b8e5dc82a7012360999b603af4e2ee300d1e4207cbb4f6d628723f8741552e38",
+    "split_dsgroup_v1.csv": "fa2029a0a58b279fb54d53e9ffd7cf3a5ed5a74787c36b4c6f7ce6b088f63c0d",
+    "parsed_v1.jsonl": "17a5f8d5c83c73155716c7a684650fc52c5219c1ab12cb78c946f198ac821f92",
+    "b0_logreg_seed42.yaml": "660b261ece8dc4b35ef593cedeb4c383d1a8d94205dbc7504f27017bc066df32",
+    "b1_tfidf_svm_seed42.yaml": "99227c9d2827eb1ad60047316ecc073a49523a391a4a2b5f43374336a860a0f8"
+  },
+  "script_sha256": "f08e50f09f42196c86aa4e1fa0d5de86f406dcb866dfce6233d422788f171f20",
+  "note": "B0/B1 are deterministic given the data, so seed spread is a determinism check, not a variance estimate; uncertainty comes from the document-clustered paired bootstrap over the 59 val rows / 33 documents."
+}

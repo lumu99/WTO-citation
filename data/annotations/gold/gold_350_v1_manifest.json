@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-03",
+  "gold_350": "data/annotations/gold/gold_350_v1.jsonl",
+  "gold_350_sha256": "fc24e745920a4e092f5140e3ca8ba6ab3617d03589dea365b73b71d16716a552",
+  "gold_350_rows": 350,
+  "gold_341_labeled": "data/annotations/gold/gold_341_labeled_v1.jsonl",
+  "gold_341_sha256": "afee32c52e7e530e6af8097b945bd4a02c83969b31bf325c72a72db194b69d35",
+  "gold_341_rows": 341,
+  "labels": {
+    "NEUTRAL": 91,
+    "RECITE": 22,
+    "ADOPT": 211,
+    "DEPART": 4,
+    "DISTINGUISH": 13
+  },
+  "split_counts": {
+    "test": 46,
+    "train": 236,
+    "val": 59
+  }
+}

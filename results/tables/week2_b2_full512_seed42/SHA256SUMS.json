@@ -1,0 +1,91 @@
+{
+  "created": "2026-12-04",
+  "acceptance": "PASS",
+  "run": {
+    "model": "nlpaueb/legal-bert-base-uncased",
+    "seed": 42,
+    "max_len": 512,
+    "epochs": 3,
+    "batch_size": 16,
+    "split": "val",
+    "n_train": 236,
+    "n_val": 59,
+    "n_test": 0,
+    "runtime_seconds": 148.4,
+    "dry_run": false,
+    "device": "B README reports MPS; not independently evidenced by runtime environment dump"
+  },
+  "checks": {
+    "prediction_rows": 59,
+    "ids_match_current_val_gold": true,
+    "duplicate_ids": 0,
+    "label_set_valid": true,
+    "class_prob_keys_complete": true,
+    "max_probability_sum_error": 0.0002,
+    "confusion_total": 59,
+    "C_metrics_match_B": true,
+    "val_snapshot_matches_current_gold_labels": true,
+    "test_ids_in_prediction": 0
+  },
+  "hashes": {
+    "original_zip": {
+      "path": "results\\logs\\week2_b2_full512_seed42\\B第二周实验_原始交付.zip",
+      "sha256": "ff58eb5eab99e5a15427a74002d68935a9585cf5ae6539897d54e62301e1e363"
+    },
+    "b_readme": {
+      "path": "results\\logs\\week2_b2_full512_seed42\\B交付说明.md",
+      "sha256": "ca1afb8ef4c3e14e88f5452951f6e19102e359f0d52ce55f6192812e14e6848d"
+    },
+    "config": {
+      "path": "results\\logs\\week2_b2_full512_seed42\\b2_legalbert_seed42.yaml",
+      "sha256": "576c248ac764aba138c7d695a6c6a365b5fe784ef68984bba9500999591b6bf3"
+    },
+    "run_json": {
+      "path": "results\\logs\\week2_b2_full512_seed42\\run.json",
+      "sha256": "8f6a6f93a6aa20f71e1c61a790802da4612b1eace02aa19bc6e425d4aad0987b"
+    },
+    "val_gold_snapshot": {
+      "path": "results\\logs\\week2_b2_full512_seed42\\gold_val_only_w2_v1.jsonl",
+      "sha256": "9a4e229b24657af1b580de72548e2516ac4b9f92f9b94eae1fb00fc328d4e4ba"
+    },
+    "prediction": {
+      "path": "results\\predictions\\week2_b2_full512_seed42_val.jsonl",
+      "sha256": "5253d0148519392a51403682cab998ca59d70e0d4c0dd792bcfe59a47d5c040c"
+    },
+    "B_metrics": {
+      "path": "results\\tables\\week2_b2_full512_seed42\\B_metrics.csv",
+      "sha256": "3d392fd2d934eecc165aacd9843e8c8eda1a9d224d794c77a510112924ea01ae"
+    },
+    "C_metrics": {
+      "path": "results\\tables\\week2_b2_full512_seed42\\C_metrics.csv",
+      "sha256": "8561f77a7234a987f6c253ada0dffe0d8b4e95a1a1985342ea1a5469ebd2cbb9"
+    },
+    "B_confusion": {
+      "path": "results\\tables\\week2_b2_full512_seed42\\B_confusion_matrix.csv",
+      "sha256": "5f6f6a0f342e29e084ea359685b31d7852d66b24493c6f11d8100bfac65abce1"
+    },
+    "C_confusion": {
+      "path": "results\\tables\\week2_b2_full512_seed42\\C_confusion_matrix.csv",
+      "sha256": "5f6f6a0f342e29e084ea359685b31d7852d66b24493c6f11d8100bfac65abce1"
+    },
+    "authoritative_gold": {
+      "path": "data\\annotations\\gold\\gold_341_labeled_v1.jsonl",
+      "sha256": "afee32c52e7e530e6af8097b945bd4a02c83969b31bf325c72a72db194b69d35"
+    },
+    "frozen_split": {
+      "path": "data\\splits\\split_dsgroup_v1.csv",
+      "sha256": "fa2029a0a58b279fb54d53e9ffd7cf3a5ed5a74787c36b4c6f7ce6b088f63c0d"
+    },
+    "evaluator": {
+      "path": "src\\eval\\evaluate.py",
+      "sha256": "bb5e70eafc55ca74cf59967492284dc6d9bf2fcc3df4d7e91da7fad0763dbac9"
+    }
+  },
+  "gaps_non_blocking": [
+    "B交付未含实际启动命令文本",
+    "未含Python/PyTorch/Transformers版本及硬件环境完整快照；MPS仅见于B README自述",
+    "未含逐epoch训练日志/原始stdout",
+    "trainval派生输入gold_trainval_only_w2_v1.jsonl未随本次归档，故无法独立核对训练输入字节哈希",
+    "B使用的源代码版本哈希未提供"
+  ]
+}

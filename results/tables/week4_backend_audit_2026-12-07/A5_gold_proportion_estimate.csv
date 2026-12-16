@@ -1,0 +1,6 @@
+function_label,n_sample,sample_share,design_weighted_share,ci95_low,ci95_high,unweighted_share,unweighted_ci95_low,unweighted_ci95_high,note
+ADOPT,211,0.6188,0.6182,0.5141,0.7194,0.6188,0.5148,0.7196,"Target population = 688-anchor deduplicated in_scope pool of the 25 sampled reports; not all WTO documents, not mention-weighted. CI = doc_id cluster bootstrap, 2000 reps."
+DISTINGUISH,13,0.0381,0.0382,0.0152,0.0692,0.0381,0.0152,0.0692,"Target population = 688-anchor deduplicated in_scope pool of the 25 sampled reports; not all WTO documents, not mention-weighted. CI = doc_id cluster bootstrap, 2000 reps."
+DEPART,4,0.0117,0.0118,0.0,0.0281,0.0117,0.0,0.0281,"Target population = 688-anchor deduplicated in_scope pool of the 25 sampled reports; not all WTO documents, not mention-weighted. CI = doc_id cluster bootstrap, 2000 reps."
+RECITE,22,0.0645,0.0646,0.034,0.1017,0.0645,0.0338,0.1018,"Target population = 688-anchor deduplicated in_scope pool of the 25 sampled reports; not all WTO documents, not mention-weighted. CI = doc_id cluster bootstrap, 2000 reps."
+NEUTRAL,91,0.2669,0.2673,0.17,0.3614,0.2669,0.17,0.361,"Target population = 688-anchor deduplicated in_scope pool of the 25 sampled reports; not all WTO documents, not mention-weighted. CI = doc_id cluster bootstrap, 2000 reps."

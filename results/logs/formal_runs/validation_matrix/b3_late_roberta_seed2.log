@@ -1,0 +1,8 @@
+[2026-12-04 11:26:04] run b3_fusion.py b3_late_roberta seed 2 batch 16
+[data] train=236, val=59, test=0
+[b3] late model=roberta-base features=32 device=mps
+[b3] epoch 1 loss=1.5607 val macro_f1=0.1774
+[b3] epoch 2 loss=1.3876 val macro_f1=0.1774
+[b3] epoch 3 loss=1.3604 val macro_f1=0.1774
+[b3] early stop at epoch 3
+[b3] val quick macro_f1=0.3238 -> ./predictions/b3_late_roberta_seed2_val.jsonl; log ./results/logs/dev_b3_late_roberta_seed2

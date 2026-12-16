@@ -1,0 +1,10 @@
+﻿item,plan_value,plan_source,actual_value,actual_evidence_path,deviation_explanation,impact,status
+金标准规模,350 条,分工.txt A任务3：金标准350,350 条（341 in_scope + 9 out_of_scope_party_only）,data/annotations/gold/gold_350_v1_manifest.json（gold_350_rows=350）；data/annotations/gold/gold_350_v1.jsonl,达成；无偏差,无,达成
+建模金标准（五类有标签）,未单列（计划隐含=训练+验证+测试全部来自金标准）,分工.txt A任务2,341 条 in_scope 有五类标签,data/annotations/gold/gold_341_labeled_v1.jsonl；gold_350_v1_manifest.json,9 条 out_of_scope_party_only 标签留空，不进建模分母,五类统计与建模分母统一为 341,达成
+预标注,250–450 条，仅来自训练组 DS,分工.txt A任务3：预标注250-450，预标注只来自训练组DS编号,未交付/无法核实,当前工作包内未发现预标注文件（data/annotations/ 下仅 gold/ 与 raw/，raw/ 无内容）；B 第三周交付（AC-B结果(1).zip）亦无预标注产物,按周 3 工作说明 A3 规则：查无正式文件与来源，写'未交付/无法核实'，不写 0、不推测并入训练,训练规模未达计划下限 495；模型训练仅用金标准 train 236 条,未交付
+训练集规模,495–695（金标准 train 245 + 预标注 250–450）,分工.txt A任务3,236 条（仅金标准 train）,data/splits/split_dsgroup_v1.csv + gold_341_labeled_v1.jsonl 按 doc_id 连接,预标注未交付 → 训练量=金标准 train；第三周 P0 终稿后划分重冻结为 236/59/46（第二周 245/52/53 作废）,训练样本显著少于计划；B 主实验在 236 条 train 上进行,口径已冻结
+验证集,52,分工.txt A任务3：验证52,59,data/splits/split_dsgroup_v1.csv（DS213/DS344AB/DS344P/DS523/DS546）,第三周 P0 终稿后重做 DS 级平衡划分；旧 245/52/53 为第二周版本,val 仅用于早停与融合选择；val 五类 support 47/1/2/3/6,口径已冻结
+测试集,53,分工.txt A任务3：测试53,46,data/splits/split_dsgroup_v1.csv（DS121/DS212/DS464/DS98）；B 交付 B_test46.csv,第三周划分重冻结后 test=46；旧 test 表（245/52/53 口径）与当前 test 有 13 个同锚点（均在 DS212_PANEL_2003），不能当作当前成绩,test 五类 support 36/0/0/4/6（DISTINGUISH/DEPART 无正例）；部分暴露需双层披露（46 条 + 去 DS212 的 33 条）,口径已冻结
+划分封存,按 7:1.5:1.5 封存并记 sha256,分工.txt A任务2,当前冻结划分 sha256=fa2029a0a58b279fb54d53e9ffd7cf3a5ed5a74787c36b4c6f7ce6b088f63c0d（本文件计算）,data/splits/split_dsgroup_v1.csv；第二周封存清单见 A任务2交付/03_划分封存/seal_sha256.txt（旧划分）,第三周重新冻结时的新封存清单未随当前工作包提供；以冻结文件本身为准,下游以当前 split 文件为准,口径已冻结
+测试集全人工,是,分工.txt A任务2：测试集全人工,是（46 条全部来自金标准人工仲裁）,gold_350_v1.jsonl 全部 350 条 label_source 为仲裁产物,无偏差,无,达成
+预标注防泄漏约束,预标注不得进 val/test,分工.txt A任务3,预标注未发生 → 约束自然满足；当前 train/val/test 均来自金标准,无预标注文件（见'预标注'行）,无偏差（以'未交付'形式满足约束）,后续若补预标注须重审泄漏检查,约束有效

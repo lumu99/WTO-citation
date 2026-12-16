@@ -1,0 +1,31 @@
+{
+  "source_rows": 239,
+  "source_sha256": "2e8bc8f82fc91d128e20f458277ee96bedcac6de8010a6a329aa42e04d719f76",
+  "crosswalk_sha256": "a9180a76cc912e1641a0948cde81fcdd1ab58ea09a7c97e39075eaf068adc617",
+  "mapping_status": {
+    "not_mappable_present": 16,
+    "qualitative_only": 86,
+    "approved_label_subset": 137
+  },
+  "context_status": {
+    "unique_exact_citation": 203,
+    "multiple_exact_citations": 24,
+    "no_exact_citation": 12
+  },
+  "joint": {
+    "not_mappable_present|unique_exact_citation": 16,
+    "qualitative_only|unique_exact_citation": 74,
+    "approved_label_subset|unique_exact_citation": 113,
+    "approved_label_subset|multiple_exact_citations": 17,
+    "approved_label_subset|no_exact_citation": 7,
+    "qualitative_only|multiple_exact_citations": 7,
+    "qualitative_only|no_exact_citation": 5
+  },
+  "candidate_input_rows": 113,
+  "candidate_support": {
+    "DEPART": 13,
+    "DISTINGUISH": 100
+  },
+  "coverage_csv_sha256": "e922ec18b72e674ad51febbd9ad9beffb328747750d2207673e5bdd32ea75988",
+  "candidate_jsonl_sha256": "9ebbf40534d98e27c9d4c024eb64b85d60062e03762ecde6d22adf295e1e9a65"
+}

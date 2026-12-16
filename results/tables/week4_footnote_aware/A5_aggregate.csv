@@ -1,0 +1,5 @@
+model,condition,macro_f1_5label_mean,macro_f1_5label_std,macro_f1_5label_min,macro_f1_5label_max,macro_f1_supported_mean,macro_f1_supported_std,macro_f1_supported_min,macro_f1_supported_max,accuracy_mean,accuracy_std,accuracy_min,accuracy_max,n_seeds
+b0_logreg,base_input,0.351,0.0,0.351,0.351,0.351,0.0,0.351,0.351,0.6441,0.0,0.6441,0.6441,3
+b0_logreg,footnote_aware,0.3893,0.0,0.3893,0.3893,0.3893,0.0,0.3893,0.3893,0.7458,0.0,0.7458,0.7458,3
+b1_tfidf_svm,base_input,0.2601,0.0,0.2601,0.2601,0.2601,0.0,0.2601,0.2601,0.7288,0.0,0.7288,0.7288,3
+b1_tfidf_svm,footnote_aware,0.2112,0.0,0.2112,0.2112,0.2112,0.0,0.2112,0.2112,0.5763,0.0,0.5763,0.5763,3

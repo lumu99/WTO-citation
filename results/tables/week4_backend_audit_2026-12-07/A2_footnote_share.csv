@@ -1,0 +1,7 @@
+split,in_footnote,n,share_of_split,span_in_window,span_missing,mean_context_chars
+test,False,26,0.5652,26,0,2472.2
+test,True,20,0.4348,0,20,2271.1
+train,False,113,0.4788,108,5,3853.8
+train,True,123,0.5212,5,118,2177.7
+val,False,27,0.4576,27,0,3134.3
+val,True,32,0.5424,0,32,1617.8

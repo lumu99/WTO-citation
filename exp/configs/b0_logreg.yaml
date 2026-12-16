@@ -1,0 +1,20 @@
+name: b0_logreg
+data:
+  gold: [data/annotations/gold/gold_350_v1.jsonl]
+  prelabel: []                     # B0 uses gold only
+  prelabel_weight: 1.0
+features:
+  groups: [section, citation, marker]   # ablation: drop one group
+  parsed_path: data/parsed/parsed_v1.jsonl
+model:
+  C: 1.0
+  max_iter: 2000
+  max_len: null                    # no tokenizer; whole record used
+  truncation: null
+training:
+  class_weight: inv_sqrt
+dry_run:
+  max_samples_per_split: 40
+  fixture:
+    gold: code/models/fixtures/smoke_annotations.jsonl
+    split_file: code/models/fixtures/smoke_split.csv

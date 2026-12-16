@@ -1,0 +1,7 @@
+[2026-12-04 10:48:08] run b2_transformer.py b2_legalbert seed 2 batch 16
+[data] train=236, val=59, test=0
+[b2] model=nlpaueb/legal-bert-base-uncased max_len=512 device=mps
+[b2] epoch 1 loss=1.4800 val macro_f1=0.1616
+[b2] epoch 2 loss=1.3255 val macro_f1=0.1774
+[b2] epoch 3 loss=1.2430 val macro_f1=0.1774
+[b2] val quick macro_f1=0.1774 -> ./predictions/b2_legalbert_seed2_val.jsonl; log ./results/logs/dev_b2_legalbert_seed2

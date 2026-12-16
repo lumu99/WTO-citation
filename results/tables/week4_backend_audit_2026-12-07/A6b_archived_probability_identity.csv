@@ -1,0 +1,7 @@
+model,n,label_agreement,max_abs_prob_diff
+b3_late_roberta_seed1,59,59,0.0017
+b3_late_roberta_seed2,59,59,0.001
+b3_late_roberta_seed42,59,59,0.0012
+b3_late_legalbert_seed42,59,59,0.0298
+b3_late_bert_seed42,59,59,0.0025
+b1_tfidf_svm_seed42,59,29,0.7395

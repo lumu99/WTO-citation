@@ -1,0 +1,114 @@
+anchor_id,doc_id,para_id,citation_span,cited_case_id,in_footnote,dedup_keep,status
+DS344_PANEL_2008#7.6#02,DS344_PANEL_2008,7.6,US – Wool Shirts and Blouses,DS33,True,False,removed_in_v3
+DS344_PANEL_2008#7.30#03,DS344_PANEL_2008,7.30,US – Zeroing (EC),DS294,True,False,removed_in_v3
+DS344_PANEL_2008#7.31#02,DS344_PANEL_2008,7.31,"Appellate Body Report, United States – Sunset Review of Anti-Dumping Duties",,True,False,removed_in_v3
+DS344_PANEL_2008#7.31#03,DS344_PANEL_2008,7.31,US – Corrosion-Resistant Steel Sunset Review,DS244,True,False,removed_in_v3
+DS344_PANEL_2008#7.40#02,DS344_PANEL_2008,7.40,US – Zeroing (Japan),DS322,True,True,removed_in_v3
+DS344_PANEL_2008#7.52#03,DS344_PANEL_2008,7.52,WT/DS165/AB/R,DS165,True,False,removed_in_v3
+DS344_PANEL_2008#7.58#03,DS344_PANEL_2008,7.58,US – Softwood Lumber V,DS264,True,False,removed_in_v3
+DS350_PANEL_2009#6.12#01,DS350_PANEL_2009,6.12,Stainless Steel Bar From Germany (Period of Review: 1 March 2004 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#6.12#02,DS350_PANEL_2009,6.12,Stainless Steel Bar From Germany (Period of Review:  2 August 2001 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#6.12#03,DS350_PANEL_2009,6.12,Stainless Steel Bar From Italy (Period of Review:  2 August 2001 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#6.14#01,DS350_PANEL_2009,6.14,Stainless Steel Bar From Germany (Period of Review: 1 March 2004 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#7.6#02,DS350_PANEL_2009,7.6,US – Wool Shirts and Blouses,DS33,True,True,removed_in_v3
+DS350_PANEL_2009#7.19#02,DS350_PANEL_2009,7.19,"(""US – Carbon Steel""), WT/DS213/AB/R and Corr.1, adopted",DS213,True,True,removed_in_v3
+DS350_PANEL_2009#VIIr6-7.25#05,DS350_PANEL_2009,VIIr6-7.25,Japan – Measures Affecting Agricultural Products,DS76,False,True,removed_in_v3
+DS350_PANEL_2009#VIIr7-7.26#04,DS350_PANEL_2009,VIIr7-7.26,WT/DS165/AB/R,DS165,True,False,removed_in_v3
+DS350_PANEL_2009#VIIr35-7.54#03,DS350_PANEL_2009,VIIr35-7.54,EC – Bananas III (Ecuador),DS27,True,False,removed_in_v3
+DS350_PANEL_2009#VIIr45-7.64#04,DS350_PANEL_2009,VIIr45-7.64,WT/DS62/AB/R,DS62,True,True,removed_in_v3
+DS350_PANEL_2009#VIIr46-7.65#03,DS350_PANEL_2009,VIIr46-7.65,Korea – Dairy,DS98,True,False,removed_in_v3
+DS350_PANEL_2009#VIIr97-37#01,DS350_PANEL_2009,VIIr97-37,Stainless Steel Bar From France (Period of Review:  1 March 2004 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#VIIr97-37#02,DS350_PANEL_2009,VIIr97-37,Stainless Steel Bar From France (Period of Review:  1 March 2003 – 29 February,,False,False,removed_in_v3
+DS350_PANEL_2009#VIIr97-37#03,DS350_PANEL_2009,VIIr97-37,Stainless Steel Bar From Germany (Period of Review: 1 March 2004 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#VIIr97-37#04,DS350_PANEL_2009,VIIr97-37,Stainless Steel Bar From Germany (Period of Review:  2 August 2001 – 28 February,,False,False,removed_in_v3
+DS350_PANEL_2009#VIIr97-37#05,DS350_PANEL_2009,VIIr97-37,Stainless Steel Bar From Italy (Period of Review:  2 August 2001 – 28 February,,False,False,removed_in_v3
+DS184_AB_2001#57#02,DS184_AB_2001,57,WT/DS2/AB/R,DS2,True,True,removed_in_v3
+DS471_AB_2017#5r29-5.29#03,DS471_AB_2017,5r29-5.29,(Article 21.5 – Canada),,True,False,removed_in_v3
+DS471_AB_2017#5r64-5.64#01,DS471_AB_2017,5r64-5.64,US – Washing Machines,DS464,False,False,removed_in_v3
+DS471_AB_2017#5r89-5.89#02,DS471_AB_2017,5r89-5.89,US – Zeroing (Japan),DS322,False,True,removed_in_v3
+DS471_AB_2017#5r131-5.132#02,DS471_AB_2017,5r131-5.132,US - Zeroing (Japan),DS322,True,True,removed_in_v3
+DS471_AB_2017#5r145-5.146#02,DS471_AB_2017,5r145-5.146,complaint),DS353,True,False,removed_in_v3
+DS471_AB_2017#5r173-5.172#02,DS471_AB_2017,5r173-5.172,US – Carbon Steel (India),DS436,True,False,removed_in_v3
+DS212_PANEL_2003#2.57#02,DS212_PANEL_2003,2.57,US – Lead and Bismuth II,DS138,True,False,removed_in_v3
+DS523_PANEL_2018#7r1-7.118#10,DS523_PANEL_2018,7r1-7.118,US – Zeroing (Japan),DS322,True,True,removed_in_v3
+DS523_PANEL_2018#7r7-7.304#04,DS523_PANEL_2018,7r7-7.304,US – Zeroing (Japan),DS322,True,True,removed_in_v3
+DS213_PANEL_2002#Vr12-5.12#02,DS213_PANEL_2002,Vr12-5.12,WT/DS138/R,DS138,True,False,removed_in_v3
+DS121_AB_2000#Vr3-90#03,DS121_AB_2000,Vr3-90,WT/DS103/AB/R,DS103,False,True,removed_in_v3
+DS98_AB_2000#9#02,DS98_AB_2000,9,WT/DS27/AB/R,DS27,True,True,removed_in_v3
+DS98_AB_2000#15#02,DS98_AB_2000,15,Japan – Agricultural,,True,False,removed_in_v3
+DS98_AB_2000#25#04,DS98_AB_2000,25,WT/DS50/AB/R,DS50,True,False,removed_in_v3
+DS98_AB_2000#IVr3-80#15,DS98_AB_2000,IVr3-80,Argentina – Safeguard Measures on Imports of Footwear,DS121,True,True,removed_in_v3
+DS344_PANEL_2008#7.31#02,DS344_PANEL_2008,7.31,United States – Sunset Review of Anti-Dumping Duties on Corrosion-Resistant Carbon Steel Flat Products from Japan,DS244,True,False,new_in_v3
+DS184_AB_2001#IIr2-25#02,DS184_AB_2001,IIr2-25,United States – Wheat Gluten,,False,False,new_in_v3
+DS471_AB_2017#5r4-5.4#03,DS471_AB_2017,5r4-5.4,EC ‒ Bed Linen,DS141,True,True,new_in_v3
+DS471_AB_2017#5r18-5.18#07,DS471_AB_2017,5r18-5.18,EC ‒ Hormones,,True,False,new_in_v3
+DS471_AB_2017#5r21-5.21#01,DS471_AB_2017,5r21-5.21,US ‒ Washing Machines,DS464,False,False,new_in_v3
+DS471_AB_2017#5r26-5.26#01,DS471_AB_2017,5r26-5.26,US ‒ Washing Machines,DS464,False,False,new_in_v3
+DS471_AB_2017#5r29-5.29#02,DS471_AB_2017,5r29-5.29,US ‒ Washing Machines,DS464,True,False,new_in_v3
+DS471_AB_2017#5r29-5.29#04,DS471_AB_2017,5r29-5.29,US ‒ Zeroing (Japan),DS322,True,False,new_in_v3
+DS471_AB_2017#5r29-5.29#05,DS471_AB_2017,5r29-5.29,US ‒ Softwood Lumber V (Article 21.5 – Canada),DS264,True,True,new_in_v3
+DS471_AB_2017#5r46-5.46#02,DS471_AB_2017,5r46-5.46,EC ‒ Bed Linen,DS141,True,False,new_in_v3
+DS471_AB_2017#5r46-5.46#06,DS471_AB_2017,5r46-5.46,EC ‒ Bed Linen,DS141,True,False,new_in_v3
+DS471_AB_2017#5r63-5.63#01,DS471_AB_2017,5r63-5.63,US ‒ Washing Machines,DS464,False,False,new_in_v3
+DS471_AB_2017#5r64-5.64#01,DS471_AB_2017,5r64-5.64,US ‒ Washing Machines,DS464,False,False,new_in_v3
+DS471_AB_2017#5r78-5.78#03,DS471_AB_2017,5r78-5.78,US ‒ Zeroing (Japan),DS322,True,True,new_in_v3
+DS471_AB_2017#5r89-5.89#01,DS471_AB_2017,5r89-5.89,US ‒ Zeroing (Japan),DS322,False,True,new_in_v3
+DS471_AB_2017#5r102-5.103#01,DS471_AB_2017,5r102-5.103,US ‒ Washing Machines,DS464,False,True,new_in_v3
+DS471_AB_2017#5r105-5.106#01,DS471_AB_2017,5r105-5.106,US ‒ Washing Machines,DS464,False,True,new_in_v3
+DS471_AB_2017#5r113-5.114#05,DS471_AB_2017,5r113-5.114,EC ‒ IT Products,,True,False,new_in_v3
+DS471_AB_2017#5r128-5.129#01,DS471_AB_2017,5r128-5.129,US ‒ Zeroing (EC),DS294,False,False,new_in_v3
+DS471_AB_2017#5r129-5.130#02,DS471_AB_2017,5r129-5.130,EC ‒ Poultry,DS69,False,True,new_in_v3
+DS471_AB_2017#5r130-5.131#02,DS471_AB_2017,5r130-5.131,US ‒ Corrosion-Resistant Steel Sunset Review,DS244,True,False,new_in_v3
+DS471_AB_2017#5r131-5.132#02,DS471_AB_2017,5r131-5.132,US ‒ Zeroing (Japan),DS322,True,False,new_in_v3
+DS471_AB_2017#5r137-5.138#02,DS471_AB_2017,5r137-5.138,US ‒ Corrosion-Resistant Steel Sunset Review,DS244,True,False,new_in_v3
+DS471_AB_2017#5r145-5.146#02,DS471_AB_2017,5r145-5.146,US ‒ Large Civil Aircraft (2nd complaint),DS353,True,False,new_in_v3
+DS471_AB_2017#5r145-5.146#06,DS471_AB_2017,5r145-5.146,US – Large Civil Aircraft (2nd complaint),DS353,True,False,new_in_v3
+DS471_AB_2017#5r145-5.146#08,DS471_AB_2017,5r145-5.146,EC – Asbestos,DS135,True,False,new_in_v3
+DS471_AB_2017#5r145-5.146#10,DS471_AB_2017,5r145-5.146,EC ‒ Seal Products,,True,False,new_in_v3
+DS471_AB_2017#5r156-5.157#02,DS471_AB_2017,5r156-5.157,US ‒ Corrosion-Resistant Steel Sunset Review,DS244,True,False,new_in_v3
+DS471_AB_2017#5r168-5.168#03,DS471_AB_2017,5r168-5.168,EC ‒ Fasteners (China),DS397,True,False,new_in_v3
+DS471_AB_2017#5r173-5.172#02,DS471_AB_2017,5r173-5.172,US ‒ Carbon Steel (India),DS436,True,False,new_in_v3
+DS471_AB_2017#5r173-5.172#04,DS471_AB_2017,5r173-5.172,US ‒ Carbon Steel (India),DS436,True,False,new_in_v3
+DS212_PANEL_2003#7.114#01,DS212_PANEL_2003,7.114,US – Lead and Bismuth II,DS138,True,False,new_in_v3
+DS212_PANEL_2003#7.120#02,DS212_PANEL_2003,7.120,United States – Anti-Dumping,,True,False,new_in_v3
+DS212_PANEL_2003#7.120#03,DS212_PANEL_2003,7.120,US – 1916 Act (EC),DS136,True,True,new_in_v3
+DS212_PANEL_2003#7.120#04,DS212_PANEL_2003,7.120,United States – Anti-Dumping,,True,False,new_in_v3
+DS212_PANEL_2003#7.120#05,DS212_PANEL_2003,7.120,US – 1916 Act (Japan),DS162,True,True,new_in_v3
+DS212_PANEL_2003#7.120#06,DS212_PANEL_2003,7.120,US – 1916 Act,,True,False,new_in_v3
+DS212_PANEL_2003#7.120#07,DS212_PANEL_2003,7.120,US – 1916 Act,,True,False,new_in_v3
+DS212_PANEL_2003#7.120#08,DS212_PANEL_2003,7.120,WT/DS136/AB/R,DS136,True,False,new_in_v3
+DS212_PANEL_2003#7.120#09,DS212_PANEL_2003,7.120,WT/DS162/AB/R ,DS162,True,False,new_in_v3
+DS212_PANEL_2003#7.120#10,DS212_PANEL_2003,7.120,Thailand - Cigarettes,DS371,True,True,new_in_v3
+DS212_PANEL_2003#7.120#11,DS212_PANEL_2003,7.120,US – 1916 Act,,True,False,new_in_v3
+DS212_PANEL_2003#7.120#12,DS212_PANEL_2003,7.120,WT/DS136/AB/R,DS136,True,False,new_in_v3
+DS212_PANEL_2003#7.120#13,DS212_PANEL_2003,7.120,WT/DS162/AB/R,DS162,True,False,new_in_v3
+DS212_PANEL_2003#7.123#01,DS212_PANEL_2003,7.123,US – Section 301 Trade Act,DS152,True,False,new_in_v3
+DS212_PANEL_2003#7.124#01,DS212_PANEL_2003,7.124,India – Patents (US),DS50,True,False,new_in_v3
+DS212_PANEL_2003#7.125#01,DS212_PANEL_2003,7.125,India – Patents (US),DS50,False,True,new_in_v3
+DS212_PANEL_2003#7.125#02,DS212_PANEL_2003,7.125,US – Section 301 Trade Act,DS152,True,True,new_in_v3
+DS212_PANEL_2003#7.125#03,DS212_PANEL_2003,7.125,India – Patents (US),DS50,True,False,new_in_v3
+DS212_PANEL_2003#7.125#04,DS212_PANEL_2003,7.125,India – Patents (US),DS50,True,False,new_in_v3
+DS212_PANEL_2003#7.126#01,DS212_PANEL_2003,7.126,US – 1916 Act (EC),DS136,False,True,new_in_v3
+DS212_PANEL_2003#7.126#02,DS212_PANEL_2003,7.126,US – 1916 Act (EC),DS136,True,False,new_in_v3
+DS212_PANEL_2003#7.127#01,DS212_PANEL_2003,7.127,US – Section 301 Trade Act,DS152,False,False,new_in_v3
+DS212_PANEL_2003#7.127#02,DS212_PANEL_2003,7.127,US – Section 301 Trade Act,DS152,True,False,new_in_v3
+DS212_PANEL_2003#7.127#03,DS212_PANEL_2003,7.127,US – Section 301 Trade Act,DS152,True,False,new_in_v3
+DS212_PANEL_2003#7.136#01,DS212_PANEL_2003,7.136,US – Section 301 Trade Act,DS152,True,True,new_in_v3
+DS212_PANEL_2003#7.137#01,DS212_PANEL_2003,7.137,US – Lead and Bismuth II,DS138,False,False,new_in_v3
+DS212_PANEL_2003#7.139#01,DS212_PANEL_2003,7.139,US – Section 301 Trade Act,DS152,True,True,new_in_v3
+DS212_PANEL_2003#7.139#02,DS212_PANEL_2003,7.139,India – Patents (US),DS50,True,True,new_in_v3
+DS212_PANEL_2003#7.144#01,DS212_PANEL_2003,7.144,US – Export Restraints,DS194,False,False,new_in_v3
+DS212_PANEL_2003#7.144#02,DS212_PANEL_2003,7.144,US – Export Restraints,DS194,True,False,new_in_v3
+DS212_PANEL_2003#7.144#03,DS212_PANEL_2003,7.144,US – Section 301 Trade Act,DS152,True,False,new_in_v3
+DS212_PANEL_2003#7.144#04,DS212_PANEL_2003,7.144,US – Export Restraints,DS194,True,False,new_in_v3
+DS212_PANEL_2003#7.145#01,DS212_PANEL_2003,7.145,US – Lead and Bismuth II,DS138,False,True,new_in_v3
+DS212_PANEL_2003#7.151#01,DS212_PANEL_2003,7.151,US – Lead and Bismuth II,DS138,False,False,new_in_v3
+DS212_PANEL_2003#7.153#03,DS212_PANEL_2003,7.153,US – 1916 Act,,True,False,new_in_v3
+DS212_PANEL_2003#7.153#04,DS212_PANEL_2003,7.153,WT/DS136/AB/R,DS136,True,False,new_in_v3
+DS212_PANEL_2003#7.153#05,DS212_PANEL_2003,7.153,WT/DS162/AB/R,DS162,True,False,new_in_v3
+DS523_PANEL_2018#7r1-7.118#10,DS523_PANEL_2018,7r1-7.118,US ‒ Zeroing (Japan),DS322,True,False,new_in_v3
+DS523_PANEL_2018#7r7-7.304#04,DS523_PANEL_2018,7r7-7.304,US ‒ Zeroing (Japan),DS322,True,False,new_in_v3
+DS213_PANEL_2002#Vr99-5.99#05,DS213_PANEL_2002,Vr99-5.99,United States – Cotton Yarn,,False,False,new_in_v3
+DS213_PANEL_2002#Vr99-5.99#06,DS213_PANEL_2002,Vr99-5.99,United States – Cotton Yarn,,False,False,new_in_v3
+DS213_PANEL_2002#Vr99-5.99#09,DS213_PANEL_2002,Vr99-5.99,United States – Cotton Yarn,,False,False,new_in_v3
+DS98_AB_2000#IVr3-80#15,DS98_AB_2000,IVr3-80,"Appellate Body Report, Argentina – Safeguard Measures on Imports of",DS121,True,True,new_in_v3

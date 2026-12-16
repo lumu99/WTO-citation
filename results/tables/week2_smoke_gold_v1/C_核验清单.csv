@@ -1,0 +1,16 @@
+﻿model,check,result,detail
+b0_logreg,val prediction count,PASS,59
+b0_logreg,IDs match val gold exactly,PASS,59/59; no missing or extra IDs
+b0_logreg,duplicate anchor_id,PASS,0
+b0_logreg,five class probability values,PASS,"five labels, values [0,1], sum tolerance 0.001"
+b0_logreg,confusion matrix count,PASS,59
+b1_tfidf_svm,val prediction count,PASS,59
+b1_tfidf_svm,IDs match val gold exactly,PASS,59/59; no missing or extra IDs
+b1_tfidf_svm,duplicate anchor_id,PASS,0
+b1_tfidf_svm,five class probability values,PASS,"five labels, values [0,1], sum tolerance 0.001"
+b1_tfidf_svm,confusion matrix count,PASS,59
+b2_legalbert,val prediction count,PASS,59
+b2_legalbert,IDs match val gold exactly,PASS,59/59; no missing or extra IDs
+b2_legalbert,duplicate anchor_id,PASS,0
+b2_legalbert,five class probability values,PASS,"five labels, values [0,1], sum tolerance 0.001"
+b2_legalbert,confusion matrix count,PASS,59

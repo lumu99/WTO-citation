@@ -1,0 +1,31 @@
+{
+  "v1_anchors": 3155,
+  "v3_anchors": 3190,
+  "common": 3116,
+  "only_v1": 39,
+  "only_v3": 74,
+  "v1_dedup_pool": 688,
+  "v3_dedup_pool": 686,
+  "only_v1_by_doc": {
+    "DS350_PANEL_2009": 16,
+    "DS344_PANEL_2008": 7,
+    "DS471_AB_2017": 6,
+    "DS98_AB_2000": 4,
+    "DS523_PANEL_2018": 2,
+    "DS184_AB_2001": 1,
+    "DS212_PANEL_2003": 1,
+    "DS213_PANEL_2002": 1,
+    "DS121_AB_2000": 1
+  },
+  "only_v3_by_doc": {
+    "DS212_PANEL_2003": 37,
+    "DS471_AB_2017": 29,
+    "DS213_PANEL_2002": 3,
+    "DS523_PANEL_2018": 2,
+    "DS344_PANEL_2008": 1,
+    "DS184_AB_2001": 1,
+    "DS98_AB_2000": 1
+  },
+  "only_v3_has_u2012": 29,
+  "only_v1_period_of_review": 9
+}

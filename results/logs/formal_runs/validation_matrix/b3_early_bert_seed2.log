@@ -1,0 +1,8 @@
+[2026-12-04 10:56:00] run b3_fusion.py b3_early_bert seed 2 batch 16
+[data] train=236, val=59, test=0
+[b3] early model=bert-base-uncased features=32 device=mps
+[b3] epoch 1 loss=1.4749 val macro_f1=0.1774
+[b3] epoch 2 loss=1.3601 val macro_f1=0.1774
+[b3] epoch 3 loss=1.3274 val macro_f1=0.1774
+[b3] early stop at epoch 3
+[b3] val quick macro_f1=0.1774 -> ./predictions/b3_early_bert_seed2_val.jsonl; log ./results/logs/dev_b3_early_bert_seed2

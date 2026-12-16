@@ -1,0 +1,8 @@
+[2026-12-04 10:32:49] run b2_transformer.py b2_bert seed 1 batch 16
+[data] train=236, val=59, test=0
+[b2] model=bert-base-uncased max_len=512 device=mps
+[b2] epoch 1 loss=1.5464 val macro_f1=0.2362
+[b2] epoch 2 loss=1.3269 val macro_f1=0.2125
+[b2] epoch 3 loss=1.2549 val macro_f1=0.2183
+[b2] early stop at epoch 3
+[b2] val quick macro_f1=0.2362 -> ./predictions/b2_bert_seed1_val.jsonl; log ./results/logs/dev_b2_bert_seed1

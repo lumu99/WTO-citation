@@ -1,0 +1,72 @@
+{
+  "model": "B1_retrained_seed42",
+  "train_n": 236,
+  "val_n": 59,
+  "external_n": 113,
+  "val_labels_match_original": 59,
+  "val_total": 59,
+  "val_probability_max_abs_rounded_diff": 0.0,
+  "external_support": {
+    "DISTINGUISH": 100,
+    "DEPART": 13
+  },
+  "external_prediction_counts": {
+    "ADOPT": 98,
+    "DISTINGUISH": 0,
+    "DEPART": 0,
+    "RECITE": 0,
+    "NEUTRAL": 15
+  },
+  "confusion_label_order": [
+    "ADOPT",
+    "DISTINGUISH",
+    "DEPART",
+    "RECITE",
+    "NEUTRAL"
+  ],
+  "confusion": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      86,
+      0,
+      0,
+      0,
+      14
+    ],
+    [
+      12,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "config_sha256": "99227c9d2827eb1ad60047316ecc073a49523a391a4a2b5f43374336a860a0f8",
+  "gold_sha256": "afee32c52e7e530e6af8097b945bd4a02c83969b31bf325c72a72db194b69d35",
+  "split_sha256": "fa2029a0a58b279fb54d53e9ffd7cf3a5ed5a74787c36b4c6f7ce6b088f63c0d",
+  "input_sha256": "9ebbf40534d98e27c9d4c024eb64b85d60062e03762ecde6d22adf295e1e9a65",
+  "prediction_sha256": "86b05dd1bd6ffe5ac0ebdd2862b82512ad1a6c1af40f4d645a11a6a784ccb9eb",
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "python": "3.13.9"
+}

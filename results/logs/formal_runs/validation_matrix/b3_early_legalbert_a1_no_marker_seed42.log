@@ -1,0 +1,7 @@
+[2026-12-04 11:36:19] run b3_fusion.py b3_early_legalbert_a1_no_marker seed 42 batch 16
+[data] train=236, val=59, test=0
+[b3] early model=nlpaueb/legal-bert-base-uncased features=23 device=mps
+[b3] epoch 1 loss=1.4808 val macro_f1=0.1752
+[b3] epoch 2 loss=1.3702 val macro_f1=0.2067
+[b3] epoch 3 loss=1.3157 val macro_f1=0.2125
+[b3] val quick macro_f1=0.2125 -> ./predictions/b3_early_legalbert_a1_no_marker_seed42_val.jsonl; log ./results/logs/dev_b3_early_legalbert_a1_no_marker_seed42

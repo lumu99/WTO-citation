@@ -1,0 +1,6 @@
+anchor_id,doc_id,pdf_pages_matching_prefix,match_count,evidence_prefix,caveat
+DS344_PANEL_2008#7.133#M01,DS344_PANEL_2008,48,1,here too we feel compelled to disagree with,prefix_located
+DS344_PANEL_2008#7.55#02,DS344_PANEL_2008,29,1,model zeroing in investigations has been found to,prefix_located
+DS523_PANEL_2018#7.10#01,DS523_PANEL_2018,21,1,the appellate body has explained that a public,prefix_located
+DS523_PANEL_2018#7r7-7.292#04,DS523_PANEL_2018,86,1,thus the appellate body concluded and we agree,prefix_located
+DS523_PANEL_2018#7r6-7.234#06,DS523_PANEL_2018,72|73|75,3,appellate body reports ec and certain member states,needs_manual_footnote_page

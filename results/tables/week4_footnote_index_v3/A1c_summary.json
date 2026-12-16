@@ -1,0 +1,30 @@
+{
+  "generated": "2026-12-07",
+  "source_anchors": "data\\anchors\\anchors_v3_raw.csv",
+  "output_anchors": "data\\anchors\\anchors_v3.csv",
+  "version_label": "v3",
+  "anchors_total": 3190,
+  "body_anchors": 1465,
+  "footnote_anchors": 1725,
+  "status_counts": {
+    "not_applicable_body": 1465,
+    "unique_by_offset": 1408,
+    "resolved_by_order": 317
+  },
+  "resolved_by_order": 317,
+  "unique_by_offset": 1408,
+  "still_unresolved": 0,
+  "paragraphs_with_footnote_anchors": 805,
+  "paragraphs_with_single_solution": 805,
+  "paragraphs_with_multiple_solutions": 0,
+  "anchors_with_multiple_offset_candidates": 317,
+  "distinct_fn_ids_assigned": 658,
+  "verification": {
+    "verified_exact": 1725,
+    "verified_failed": 0
+  },
+  "failures": [],
+  "input_row_order_preserved": true,
+  "input_original_columns_unchanged": true,
+  "problems": []
+}

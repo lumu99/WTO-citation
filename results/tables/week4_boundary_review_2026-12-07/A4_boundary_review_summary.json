@@ -1,0 +1,227 @@
+{
+  "review_date": "2026-12-07",
+  "reviewer": "项目负责人（本轮代行复核，单人判定）",
+  "sampling": "stratified by in_footnote (15 + 15), random_state 20261207, drawn from the 3,155 anchors whose offsets reproduce exactly",
+  "n_reviewed": 30,
+  "verdict_counts": {
+    "ok": 26,
+    "false_positive": 1,
+    "ok_alias_duplicate": 1,
+    "missed_sibling": 1,
+    "truncated_head": 1
+  },
+  "usable_boundary": 27,
+  "usable_share": 0.9,
+  "usable_wilson95": [
+    0.7438,
+    0.9654
+  ],
+  "defect_share": 0.1,
+  "defect_wilson95": [
+    0.0346,
+    0.2562
+  ],
+  "by_in_footnote": {
+    "False": {
+      "n": 15,
+      "usable": 14,
+      "defects": [
+        "false_positive"
+      ]
+    },
+    "True": {
+      "n": 15,
+      "usable": 13,
+      "defects": [
+        "missed_sibling",
+        "truncated_head"
+      ]
+    }
+  },
+  "offset_basis": {
+    "all_slices_equal_to_span": true,
+    "kinds": {
+      "paragraph": 15,
+      "footnote[0]": 8,
+      "footnote[2]": 3,
+      "footnote[1]": 2,
+      "footnote[5]": 1,
+      "footnote[3]": 1
+    },
+    "note": "body anchors index paragraph.text; footnote anchors index that footnote block's text"
+  },
+  "population_scan": {
+    "anchors_total": 3155,
+    "defect_anchors_all": 257,
+    "defect_anchors_all_share": 0.0815,
+    "dedup_pool": 688,
+    "dedup_defect": 9,
+    "dedup_defect_share": 0.0131,
+    "defect_class_counts_all": {
+      "formula_only": 171,
+      "over_wide": 36,
+      "truncated": 29,
+      "headless": 21
+    },
+    "defect_class_counts_dedup": {
+      "over_wide": 4,
+      "truncated": 4,
+      "headless": 1
+    },
+    "dedup_defect_rows": [
+      {
+        "anchor_id": "DS350_PANEL_2009#7.19#02",
+        "in_footnote": true,
+        "defect_class": "headless",
+        "flags": "headless_parenthetical",
+        "citation_span": "(\"US – Carbon Steel\"), WT/DS213/AB/R and Corr.1, adopted"
+      },
+      {
+        "anchor_id": "DS350_PANEL_2009#7.19#03",
+        "in_footnote": true,
+        "defect_class": "over_wide",
+        "flags": "over_wide_formula",
+        "citation_span": "Appellate Body Report, Brazil – Measures Affecting Desiccated Coconut"
+      },
+      {
+        "anchor_id": "DS397_PANEL_2011#VIIr83-7.99#03",
+        "in_footnote": false,
+        "defect_class": "truncated",
+        "flags": "unbalanced_parens|short_span",
+        "citation_span": "complaint)"
+      },
+      {
+        "anchor_id": "DS397_PANEL_2011#VIIr83-7.99#04",
+        "in_footnote": false,
+        "defect_class": "truncated",
+        "flags": "strict_prefix_of_canonical",
+        "citation_span": "Argentina – Poultry"
+      },
+      {
+        "anchor_id": "DS471_PANEL_2017#7r26-7.26#02",
+        "in_footnote": true,
+        "defect_class": "truncated",
+        "flags": "unbalanced_parens|short_span",
+        "citation_span": "Complaint)"
+      },
+      {
+        "anchor_id": "DS437_AB_2015#2.44#05",
+        "in_footnote": true,
+        "defect_class": "truncated",
+        "flags": "unbalanced_parens",
+        "citation_span": "US – Large Civil Aircraft (2nd"
+      },
+      {
+        "anchor_id": "DS213_PANEL_2002#Vr15-5.15#01",
+        "in_footnote": true,
+        "defect_class": "over_wide",
+        "flags": "over_wide_formula|dangling_tail",
+        "citation_span": "Appellate Body Report, Argentina – Safeguard Measures on Imports of"
+      },
+      {
+        "anchor_id": "DS121_AB_2000#11#03",
+        "in_footnote": true,
+        "defect_class": "over_wide",
+        "flags": "over_wide_formula|dangling_tail",
+        "citation_span": "Appellate Body Report, Australia – Measures Affecting Importation of"
+      },
+      {
+        "anchor_id": "DS121_AB_2000#Vr3-90#02",
+        "in_footnote": false,
+        "defect_class": "over_wide",
+        "flags": "over_wide_formula",
+        "citation_span": "Appellate Body Report, Canada – Measures Affecting the Importation of Milk"
+      }
+    ]
+  },
+  "footnote_locator": {
+    "footnote_anchors": 1697,
+    "unique": 1386,
+    "ambiguous": 311,
+    "ambiguous_share": 0.1833,
+    "unlocatable": 0,
+    "dedup_pool": 330,
+    "dedup_ambiguous": 18,
+    "dedup_ambiguous_share": 0.0545,
+    "note": "anchor table stores no footnote index, so identical offsets in different footnote blocks of the same paragraph cannot be told apart"
+  },
+  "figure_dash": {
+    "mentions_with_u2012": 37,
+    "mentions_uncovered_by_anchor": 33,
+    "uncovered_share": 0.8919,
+    "samples": [
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r4-5.4",
+        "in_footnote": true,
+        "mention": "EC ‒ Bed Linen, para. 62; US – Zeroing (Japan), para. 135; and US – Stainless Steel (Mexico), paras. 122 and 1"
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r20-5.20",
+        "in_footnote": true,
+        "mention": "US ‒ Washing Machines, para. 7.45). The participants agree with this definition. (China's appellant's submissi"
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r20-5.20",
+        "in_footnote": true,
+        "mention": "US ‒ Washing Machines, para. 7.45)."
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r21-5.21",
+        "in_footnote": false,
+        "mention": "US ‒ Washing Machines, the Appellate Body considered that a pattern is \"[a] regular and intelligible form or s"
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r24-5.24",
+        "in_footnote": true,
+        "mention": "US ‒ Washing Machines, para. 7.46)."
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r26-5.26",
+        "in_footnote": false,
+        "mention": "US ‒ Washing Machines noted, the adjective \"significant\" can be defined as \"important, notable or consequentia"
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r29-5.29",
+        "in_footnote": true,
+        "mention": "US ‒ Washing Machines, para. 5.18."
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r29-5.29",
+        "in_footnote": true,
+        "mention": "US ‒ Zeroing (Japan), para. 131; and US ‒ Softwood Lumber V (Article 21.5 – Canada), paras. 86 and 97."
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r29-5.29",
+        "in_footnote": true,
+        "mention": "US ‒ Softwood Lumber V (Article 21.5 – Canada), paras. 86 and 97."
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r46-5.46",
+        "in_footnote": true,
+        "mention": "EC ‒ Bed Linen (Article 21.5 – India), para. 169, in turn quoting Appellate Body Report, US – Wheat Gluten, pa"
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r46-5.46",
+        "in_footnote": true,
+        "mention": "EC ‒ Bed Linen (Article 21.5 – India), para. 170)."
+      },
+      {
+        "doc_id": "DS471_AB_2017",
+        "para_id": "5r57-5.57",
+        "in_footnote": false,
+        "mention": "US ‒ Washing Machines219, to the extent that the panel had found that \"a pattern of export prices which differ"
+      }
+    ]
+  }
+}

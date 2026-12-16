@@ -1,0 +1,87 @@
+{
+  "generated_date": "2026-12-03",
+  "dataset": "NLLP 2025 Validate Your Authority / negative_treatment",
+  "authors": [
+    "M. Mikail Demir",
+    "M. Abdullah Canbaz"
+  ],
+  "paper": "Validate Your Authority: Benchmarking LLMs on Multi-Label Precedent Treatment Classification",
+  "citation": "Demir, M. Mikail, and M. Abdullah Canbaz. 2025. NLLP 2025, pp. 172-183. DOI: 10.18653/v1/2025.nllp-1.13",
+  "repository": "https://huggingface.co/datasets/mmikaildemir/negative_treatment",
+  "revision": "bb98dee1ae63fe6f3991a616074b943bf4865e0e",
+  "data_url": "https://huggingface.co/datasets/mmikaildemir/negative_treatment/resolve/bb98dee1ae63fe6f3991a616074b943bf4865e0e/SOURCE_hf.csv",
+  "license_metadata": "MIT (as declared in Hugging Face dataset card metadata)",
+  "license_note": "Preserve attribution. Dataset card license metadata does not automatically license third-party materials outside this repository.",
+  "file": {
+    "path": "SOURCE_hf.csv",
+    "bytes": 7732017,
+    "sha256": "2e8bc8f82fc91d128e20f458277ee96bedcac6de8010a6a329aa42e04d719f76",
+    "rows": 239,
+    "columns": [
+      "seed_case",
+      "citing_case",
+      "hellyer_correct_label",
+      "seed_case_name",
+      "html_cleaned",
+      "high_level_label"
+    ]
+  },
+  "crosswalk_candidate": {
+    "path": "nllp239_to_wto5_crosswalk_candidate_v1.csv",
+    "sha256": "0e9edd73c9ee1fe49bc1ad332969c501be308c749c1f37415e1d699b83bbd877",
+    "entries": 17,
+    "status": "candidate; A review required before formal scoring",
+    "proposed_mapped": 12,
+    "unmappable": 5,
+    "pre_review_coverage": {
+      "rows_with_single_candidate_target": 178,
+      "share_of_239": 0.74477,
+      "candidate_support": {
+        "DISTINGUISH": 128,
+        "DEPART": 40,
+        "NEUTRAL": 10
+      },
+      "rows_with_unmappable_source_label": 60,
+      "rows_with_multiple_candidate_targets": 1,
+      "warning": "Provisional counts include weak candidate mappings, including N -> NEUTRAL; they are not formal results and must be recomputed after A review."
+    }
+  },
+  "statistics": {
+    "records": 239,
+    "fine_labels_multi_label_records": 46,
+    "fine_label_atomic_occurrences": 286,
+    "fine_label_atomic_codes": {
+      "ACAN": 8,
+      "AR": 4,
+      "C": 36,
+      "CID": 8,
+      "D": 132,
+      "DAS": 1,
+      "DE": 9,
+      "DR": 10,
+      "DW": 10,
+      "IOR": 1,
+      "LHR": 1,
+      "N": 10,
+      "NF": 21,
+      "O": 6,
+      "OR": 18,
+      "Q": 9,
+      "R": 2
+    },
+    "high_level_atomic_occurrences": 261,
+    "high_level_labels": {
+      "CONFLICT_NOTED": 16,
+      "CRITICIZED_OR_QUESTIONED": 49,
+      "INVALIDATED": 30,
+      "LIMITED_OR_DISTINGUISHED": 156,
+      "NEUTRAL_CITATION": 10
+    }
+  },
+  "limitations": [
+    "NLLP precedent treatment taxonomy is not the WTO citation-function taxonomy.",
+    "No direct source classes for ADOPT or RECITE.",
+    "The CSV has case-level text and lacks project anchor_id/citation span/evidence sentence.",
+    "Do not report complete five-class metrics or merge project classes."
+  ]
+}

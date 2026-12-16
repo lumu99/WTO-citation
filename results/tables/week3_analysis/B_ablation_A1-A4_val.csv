@@ -1,0 +1,13 @@
+comparison,meaning,seed,full_model,variant_model,macro_f1_full,macro_f1_variant,delta_full_minus_variant,support,source
+A1,去掉话语标记,42,b3_early_legalbert,b3_early_legalbert_a1_no_marker,0.236190,0.212549,0.023641,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A2,去掉章节,42,b3_early_legalbert,b3_early_legalbert_a2_no_section,0.236190,0.177358,0.058832,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A3,去掉被引案件,42,b3_early_legalbert,b3_early_legalbert_a3_no_citation,0.236190,0.177358,0.058832,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A4,同为 B3 early，Legal-BERT 减普通 BERT,42,b3_early_legalbert,b3_early_bert,0.236190,0.175238,0.060952,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A1,去掉话语标记,1,b3_early_legalbert,b3_early_legalbert_a1_no_marker,0.236190,0.177358,0.058832,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A2,去掉章节,1,b3_early_legalbert,b3_early_legalbert_a2_no_section,0.236190,0.177358,0.058832,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A3,去掉被引案件,1,b3_early_legalbert,b3_early_legalbert_a3_no_citation,0.236190,0.226923,0.009267,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A4,同为 B3 early，Legal-BERT 减普通 BERT,1,b3_early_legalbert,b3_early_bert,0.236190,0.177358,0.058832,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A1,去掉话语标记,2,b3_early_legalbert,b3_early_legalbert_a1_no_marker,0.177358,0.236190,-0.058832,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A2,去掉章节,2,b3_early_legalbert,b3_early_legalbert_a2_no_section,0.177358,0.177358,0.000000,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A3,去掉被引案件,2,b3_early_legalbert,b3_early_legalbert_a3_no_citation,0.177358,0.177358,0.000000,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv
+A4,同为 B3 early，Legal-BERT 减普通 BERT,2,b3_early_legalbert,b3_early_bert,0.177358,0.177358,0.000000,ADOPT47 DISTINGUISH1 DEPART2 RECITE3 NEUTRAL6,C_metrics_all.csv

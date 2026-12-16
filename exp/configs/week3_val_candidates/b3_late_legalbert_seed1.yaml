@@ -1,0 +1,29 @@
+name: b3_late_legalbert
+data:
+  gold:
+  - data/annotations/gold/gold_trainval_only_v3_v1.jsonl
+  prelabel: []
+  prelabel_weight: 1.0
+features:
+  groups:
+  - section
+  - citation
+  - marker
+  parsed_path: data/parsed/parsed_v1.jsonl
+fusion:
+  mode: late
+  C: 1.0
+model:
+  name: nlpaueb/legal-bert-base-uncased
+  max_len: 512
+  truncation: stride_symmetric
+  mlp_hidden: 128
+training:
+  lr: 2.0e-05
+  batch_size: 16
+  epochs: 3
+  patience: 2
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  class_weight: inv_sqrt

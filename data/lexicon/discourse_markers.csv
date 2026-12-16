@@ -1,0 +1,59 @@
+marker,category,note
+we are persuaded by,ADOPT,
+reasoning persuasive,ADOPT,covers 'find the Appellate Body's reasoning persuasive'
+adopt the reasoning,ADOPT,
+adopt this reasoning,ADOPT,
+adopt that reasoning,ADOPT,
+as our own,ADOPT,'adopt ... as our own'
+we agree with the reasoning,ADOPT,
+we agree with the appellate body,ADOPT,
+we share the view,ADOPT,
+we endorse,ADOPT,
+we are guided by,ADOPT,also used for treaty text; weak signal
+see no reason to depart,ADOPT,overlaps DEPART 'depart from'; neg_adjacent flag disambiguates
+see no reason to deviate,ADOPT,
+no cogent reason,ADOPT,'absent cogent reasons' style quasi-binding language
+absent cogent reasons,ADOPT,
+following the approach,ADOPT,
+in line with the reasoning,ADOPT,
+consistent with the approach,ADOPT,
+we follow the,ADOPT,
+unlike in,DISTINGUISH,
+unlike the situation in,DISTINGUISH,
+unlike the measure at issue in,DISTINGUISH,
+distinguishable,DISTINGUISH,
+be distinguished from,DISTINGUISH,
+different circumstances,DISTINGUISH,
+confronted with different,DISTINGUISH,
+differs from the situation,DISTINGUISH,
+the facts of that dispute,DISTINGUISH,
+the facts in that dispute,DISTINGUISH,
+that dispute concerned,DISTINGUISH,
+that dispute involved,DISTINGUISH,
+the situation before us,DISTINGUISH,
+not comparable,DISTINGUISH,
+not apposite,DISTINGUISH,
+inapposite,DISTINGUISH,
+not on point,DISTINGUISH,
+of limited relevance,DISTINGUISH,
+does not assist,DISTINGUISH,
+in contrast to,DISTINGUISH,high false-positive rate; also contrasts party arguments
+by contrast,DISTINGUISH,high false-positive rate
+respectfully disagree,DEPART,
+compelled to depart,DEPART,
+depart from,DEPART,check neg_adjacent: 'no reason to depart from' is ADOPT
+departing from,DEPART,
+departure from,DEPART,
+deviate from,DEPART,
+decline to follow,DEPART,
+not bound by,DEPART,
+we disagree with,DEPART,
+we do not agree with,DEPART,
+unable to agree,DEPART,
+cannot agree with,DEPART,
+do not share the view,DEPART,
+not persuaded by the reasoning,DEPART,plain 'not persuaded' excluded: DS523 8/8 hits targeted party arguments
+reach a different conclusion,DEPART,
+come to a different conclusion,DEPART,
+erred in,DEPART,AB on the appealed panel report (same DS); combine with self_dispute feature
+reverse the panel's,DEPART,AB on the appealed panel report (same DS); combine with self_dispute feature

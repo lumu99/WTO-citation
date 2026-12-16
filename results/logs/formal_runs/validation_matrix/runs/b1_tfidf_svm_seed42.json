@@ -1,0 +1,19 @@
+{
+  "experiment": "dev",
+  "model": "b1_tfidf_svm",
+  "seed": 42,
+  "split": "val",
+  "split_file": "data/splits/split_dsgroup_v1.csv",
+  "output": "results/predictions/week3_val/b1_tfidf_svm_seed42_val.jsonl",
+  "dry_run": false,
+  "run_time": 0.5,
+  "metrics_quick": {
+    "macro_f1": 0.26007509386733413,
+    "f1_ADOPT": 0.8297872340425532,
+    "f1_DISTINGUISH": 0.0,
+    "f1_DEPART": 0.0,
+    "f1_RECITE": 0.0,
+    "f1_NEUTRAL": 0.47058823529411764,
+    "n": 59
+  }
+}

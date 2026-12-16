@@ -1,0 +1,19 @@
+name: b2_bert
+data:
+  gold:
+  - data/annotations/gold/gold_trainval_only_v3_v1.jsonl
+  prelabel: []
+  prelabel_weight: 1.0
+model:
+  name: bert-base-uncased
+  max_len: 512
+  truncation: stride_symmetric
+training:
+  lr: 2.0e-05
+  batch_size: 16
+  epochs: 3
+  patience: 2
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  class_weight: inv_sqrt

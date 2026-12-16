@@ -1,0 +1,19 @@
+{
+  "experiment": "dev",
+  "model": "b4_fewshot",
+  "seed": 42,
+  "split": "val",
+  "split_file": "data/splits/split_dsgroup_v1.csv",
+  "output": "results/predictions/week3_val/b4_fewshot_seed42_val.jsonl",
+  "dry_run": false,
+  "run_time": 549.8,
+  "metrics_quick": {
+    "macro_f1": 0.17735849056603775,
+    "f1_ADOPT": 0.8867924528301887,
+    "f1_DISTINGUISH": 0.0,
+    "f1_DEPART": 0.0,
+    "f1_RECITE": 0.0,
+    "f1_NEUTRAL": 0.0,
+    "n": 59
+  }
+}

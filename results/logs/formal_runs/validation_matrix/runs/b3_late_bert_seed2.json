@@ -1,0 +1,20 @@
+{
+  "experiment": "dev",
+  "model": "b3_late_bert",
+  "seed": 2,
+  "split": "val",
+  "split_file": "data/splits/split_dsgroup_v1.csv",
+  "output": "results/predictions/week3_val/b3_late_bert_seed2_val.jsonl",
+  "dry_run": false,
+  "run_time": 149.8,
+  "metrics_quick": {
+    "macro_f1": 0.33314339981006647,
+    "f1_ADOPT": 0.691358024691358,
+    "f1_DISTINGUISH": 0.0,
+    "f1_DEPART": 0.6666666666666666,
+    "f1_RECITE": 0.0,
+    "f1_NEUTRAL": 0.3076923076923077,
+    "n": 59,
+    "best_val_macro_f1": 0.21254901960784314
+  }
+}

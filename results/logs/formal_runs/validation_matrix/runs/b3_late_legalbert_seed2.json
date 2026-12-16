@@ -1,0 +1,20 @@
+{
+  "experiment": "dev",
+  "model": "b3_late_legalbert",
+  "seed": 2,
+  "split": "val",
+  "split_file": "data/splits/split_dsgroup_v1.csv",
+  "output": "results/predictions/week3_val/b3_late_legalbert_seed2_val.jsonl",
+  "dry_run": false,
+  "run_time": 150.6,
+  "metrics_quick": {
+    "macro_f1": 0.3238095238095238,
+    "f1_ADOPT": 0.6666666666666666,
+    "f1_DISTINGUISH": 0.0,
+    "f1_DEPART": 0.6666666666666666,
+    "f1_RECITE": 0.0,
+    "f1_NEUTRAL": 0.2857142857142857,
+    "n": 59,
+    "best_val_macro_f1": 0.17735849056603775
+  }
+}

@@ -1,0 +1,7 @@
+[2026-12-04 11:33:46] run b3_fusion.py b3_late_legalbert seed 2 batch 16
+[data] train=236, val=59, test=0
+[b3] late model=nlpaueb/legal-bert-base-uncased features=32 device=mps
+[b3] epoch 1 loss=1.4799 val macro_f1=0.1616
+[b3] epoch 2 loss=1.3249 val macro_f1=0.1774
+[b3] epoch 3 loss=1.2432 val macro_f1=0.1774
+[b3] val quick macro_f1=0.3238 -> ./predictions/b3_late_legalbert_seed2_val.jsonl; log ./results/logs/dev_b3_late_legalbert_seed2

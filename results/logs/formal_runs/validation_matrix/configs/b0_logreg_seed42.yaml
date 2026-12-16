@@ -1,0 +1,17 @@
+name: b0_logreg
+data:
+  gold:
+  - ./data/annotations/gold/gold_trainval_only_w2_v1.jsonl
+  prelabel: []
+  prelabel_weight: 1.0
+features:
+  groups:
+  - section
+  - citation
+  - marker
+  parsed_path: ./data/parsed/parsed_v1.jsonl
+model:
+  C: 1.0
+  max_iter: 2000
+training:
+  class_weight: inv_sqrt

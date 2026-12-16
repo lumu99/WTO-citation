@@ -1,0 +1,22 @@
+name: b1_tfidf_svm
+data:
+  gold: [data/annotations/gold/gold_350_v1.jsonl]
+  prelabel: []
+  prelabel_weight: 1.0
+tfidf:
+  ngram_range: [1, 2]
+  min_df: 2
+  max_features: 50000
+  sublinear_tf: true
+model:
+  C: 1.0
+  max_iter: 5000
+  max_len: null                    # TF-IDF over the full context_window (<=1,200 words), no tokenizer
+  truncation: null
+training:
+  class_weight: inv_sqrt
+dry_run:
+  max_samples_per_split: 40
+  fixture:
+    gold: code/models/fixtures/smoke_annotations.jsonl
+    split_file: code/models/fixtures/smoke_split.csv

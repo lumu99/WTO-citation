@@ -1,0 +1,3 @@
+[2026-12-04 10:30:49] run b0_logreg.py b0_logreg seed 42 batch -
+[data] train=236, val=59, test=0
+[b0] val quick macro_f1=0.3238 -> ./predictions/b0_logreg_seed42_val.jsonl; log ./results/logs/dev_b0_logreg_seed42

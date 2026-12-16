@@ -1,0 +1,26 @@
+name: b2_roberta
+data:
+  gold: [data/annotations/gold/gold_350_v1.jsonl]
+  prelabel: []                     # weak supervision runs: [data/annotations/prelabel_llm_v1.jsonl]
+  prelabel_weight: 1.0             # <1.0 = noise-rate down-weighting of LLM labels
+model:
+  name: roberta-base
+  max_len: 512
+  truncation: stride_symmetric
+training:
+  lr: 2.0e-5
+  batch_size: 16
+  epochs: 5                        # early stopping on val macro_f1
+  patience: 2
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  class_weight: inv_sqrt
+dry_run:
+  model_name: google/bert_uncased_L-2_H-128_A-2  # 4M params, pipeline check only
+  max_len: 128
+  epochs: 1
+  max_samples_per_split: 40
+  fixture:
+    gold: code/models/fixtures/smoke_annotations.jsonl
+    split_file: code/models/fixtures/smoke_split.csv

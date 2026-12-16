@@ -1,0 +1,59 @@
+{
+  "derived_gold": {
+    "path": "data/annotations/gold/gold_trainval_only_v3_v1.jsonl",
+    "rows": 295,
+    "sha256": "b8e5dc82a7012360999b603af4e2ee300d1e4207cbb4f6d628723f8741552e38",
+    "split_counts": {
+      "train": 236,
+      "val": 59,
+      "test": 0
+    }
+  },
+  "config_files": 39,
+  "configs_sha256": {
+    "b0_logreg_seed42.yaml": "660b261ece8dc4b35ef593cedeb4c383d1a8d94205dbc7504f27017bc066df32",
+    "b1_tfidf_svm_seed42.yaml": "99227c9d2827eb1ad60047316ecc073a49523a391a4a2b5f43374336a860a0f8",
+    "b2_bert_seed1.yaml": "0450897a987c20c5e53329ee2b91ee5146f71458af5d4b8fe20148ada57311d4",
+    "b2_bert_seed2.yaml": "0450897a987c20c5e53329ee2b91ee5146f71458af5d4b8fe20148ada57311d4",
+    "b2_bert_seed42.yaml": "0450897a987c20c5e53329ee2b91ee5146f71458af5d4b8fe20148ada57311d4",
+    "b2_legalbert_seed1.yaml": "20b761cc8374df1fc2869a8e2d07d91bd60783a0657931ff2d22972af54ba922",
+    "b2_legalbert_seed2.yaml": "20b761cc8374df1fc2869a8e2d07d91bd60783a0657931ff2d22972af54ba922",
+    "b2_legalbert_seed42.yaml": "20b761cc8374df1fc2869a8e2d07d91bd60783a0657931ff2d22972af54ba922",
+    "b2_roberta_seed1.yaml": "9288da137e90792eae299e28d91c1b2a454a1761c4246d613e6c4446fe1b602e",
+    "b2_roberta_seed2.yaml": "9288da137e90792eae299e28d91c1b2a454a1761c4246d613e6c4446fe1b602e",
+    "b2_roberta_seed42.yaml": "9288da137e90792eae299e28d91c1b2a454a1761c4246d613e6c4446fe1b602e",
+    "b3_early_bert_seed1.yaml": "cdb7d5b2048afe7d1e86237a1920cb4b4de3e804d1c42b5ea5716ba5b11ee2c7",
+    "b3_early_bert_seed2.yaml": "cdb7d5b2048afe7d1e86237a1920cb4b4de3e804d1c42b5ea5716ba5b11ee2c7",
+    "b3_early_bert_seed42.yaml": "cdb7d5b2048afe7d1e86237a1920cb4b4de3e804d1c42b5ea5716ba5b11ee2c7",
+    "b3_early_legalbert_a1_no_marker_seed1.yaml": "56fa730b07529b6bc3e0b6d74546901f884950a94aee594a43ce14502a844a34",
+    "b3_early_legalbert_a1_no_marker_seed2.yaml": "56fa730b07529b6bc3e0b6d74546901f884950a94aee594a43ce14502a844a34",
+    "b3_early_legalbert_a1_no_marker_seed42.yaml": "56fa730b07529b6bc3e0b6d74546901f884950a94aee594a43ce14502a844a34",
+    "b3_early_legalbert_a2_no_section_seed1.yaml": "6d5f1fd8f4b63f85336ce65818bbfcff1cde246226183a4793dd71ef9d37cb21",
+    "b3_early_legalbert_a2_no_section_seed2.yaml": "6d5f1fd8f4b63f85336ce65818bbfcff1cde246226183a4793dd71ef9d37cb21",
+    "b3_early_legalbert_a2_no_section_seed42.yaml": "6d5f1fd8f4b63f85336ce65818bbfcff1cde246226183a4793dd71ef9d37cb21",
+    "b3_early_legalbert_a3_no_citation_seed1.yaml": "cbfab15c8e2dc5fc7e47b9dbd5b80f626e1fa544f7ab1fc6812a3d69d3a2340b",
+    "b3_early_legalbert_a3_no_citation_seed2.yaml": "cbfab15c8e2dc5fc7e47b9dbd5b80f626e1fa544f7ab1fc6812a3d69d3a2340b",
+    "b3_early_legalbert_a3_no_citation_seed42.yaml": "cbfab15c8e2dc5fc7e47b9dbd5b80f626e1fa544f7ab1fc6812a3d69d3a2340b",
+    "b3_early_legalbert_seed1.yaml": "65a67e8a96deb40d2e60586126f8847708e84e46d645e7f084065a6f4f24e020",
+    "b3_early_legalbert_seed2.yaml": "65a67e8a96deb40d2e60586126f8847708e84e46d645e7f084065a6f4f24e020",
+    "b3_early_legalbert_seed42.yaml": "65a67e8a96deb40d2e60586126f8847708e84e46d645e7f084065a6f4f24e020",
+    "b3_early_roberta_seed1.yaml": "eb4c2f18666196aee8dcc06f59a81feeb97434e32d50082ae83eba5a819851ec",
+    "b3_early_roberta_seed2.yaml": "eb4c2f18666196aee8dcc06f59a81feeb97434e32d50082ae83eba5a819851ec",
+    "b3_early_roberta_seed42.yaml": "eb4c2f18666196aee8dcc06f59a81feeb97434e32d50082ae83eba5a819851ec",
+    "b3_late_bert_seed1.yaml": "81819832665601ccd6719aed091e11e7f196520b323875310e8217144029fe39",
+    "b3_late_bert_seed2.yaml": "81819832665601ccd6719aed091e11e7f196520b323875310e8217144029fe39",
+    "b3_late_bert_seed42.yaml": "81819832665601ccd6719aed091e11e7f196520b323875310e8217144029fe39",
+    "b3_late_legalbert_seed1.yaml": "de091b8df743f0129a8e882a1edcc03a44fbf6cddb577aee3318e6ca42c4f7cd",
+    "b3_late_legalbert_seed2.yaml": "de091b8df743f0129a8e882a1edcc03a44fbf6cddb577aee3318e6ca42c4f7cd",
+    "b3_late_legalbert_seed42.yaml": "de091b8df743f0129a8e882a1edcc03a44fbf6cddb577aee3318e6ca42c4f7cd",
+    "b3_late_roberta_seed1.yaml": "a9be03fbb31aadb0bc3db4378d4776a459e63185a84e3f4f0468697a30ccaf82",
+    "b3_late_roberta_seed2.yaml": "a9be03fbb31aadb0bc3db4378d4776a459e63185a84e3f4f0468697a30ccaf82",
+    "b3_late_roberta_seed42.yaml": "a9be03fbb31aadb0bc3db4378d4776a459e63185a84e3f4f0468697a30ccaf82",
+    "b4_fewshot_seed42.yaml": "f3c5625b764183560d3946d9113f0d74d7a32d4545db1e78dc39ef3e3209ab5f"
+  },
+  "migrated_sources": {
+    "code/models/b3_fusion.py": "4a29353a9b54698528e2f75dfbd3c5b8412b486be679e4a886702adb01590819",
+    "code/models/b4_fewshot.py": "fc832bc36db1d9991104cb6fbff0ae433d206baa51245ea22a3fadb608aab915"
+  },
+  "source_zip_sha256": "84345f2760ba7f943c65d71109d35e66eed12dc6dcc32bb12ebd52c76513499e"
+}

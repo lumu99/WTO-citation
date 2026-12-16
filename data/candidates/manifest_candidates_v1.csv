@@ -1,0 +1,294 @@
+doc_id,ds_number,doc_type,symbol,proceeding,report_date,status,case_short,agreement_area_wto,measure_type,complainant,respondent,joint_report_ds
+DS46_AB_1999,DS46,AB,WT/DS46/AB/R,original,1999-08-20,adopted,Brazil - Aircraft,SCM,,Canada,Brazil,
+DS46_PANEL_1999,DS46,PANEL,WT/DS46/R,original,1999-08-20,adopted,Brazil - Aircraft,SCM,,Canada,Brazil,
+DS46_AB_2000,DS46,AB,WT/DS46/AB/RW,compliance_21.5,2000-08-04,adopted,Brazil - Aircraft,SCM,,Canada,Brazil,
+DS46_PANEL_2000,DS46,PANEL,WT/DS46/RW,compliance_21.5,2000-08-04,adopted,Brazil - Aircraft,SCM,,Canada,Brazil,
+DS46_PANEL_2001,DS46,PANEL,WT/DS46/RW2,compliance_21.5,2001-08-23,adopted,Brazil - Aircraft,SCM,,Canada,Brazil,
+DS54_PANEL_1998,DS54,PANEL,WT/DS54/R,original,1998-07-23,adopted,Indonesia - Autos,SCM,,European Communities,Indonesia,DS55|DS59|DS64
+DS55_PANEL_1998,DS55,PANEL,WT/DS55/R,original,1998-07-23,adopted,Indonesia - Autos,SCM,,Japan,Indonesia,DS54|DS59|DS64
+DS59_PANEL_1998,DS59,PANEL,WT/DS59/R,original,1998-07-23,adopted,Indonesia - Autos,SCM,,United States,Indonesia,DS54|DS55|DS64
+DS60_AB_1998,DS60,AB,WT/DS60/AB/R,original,1998-11-25,adopted,Guatemala - Cement I,ADA,AD,Mexico,Guatemala,
+DS60_PANEL_1998,DS60,PANEL,WT/DS60/R,original,1998-11-25,adopted,Guatemala - Cement I,ADA,AD,Mexico,Guatemala,
+DS64_PANEL_1998,DS64,PANEL,WT/DS64/R,original,1998-07-23,adopted,Indonesia - Autos,SCM,,Japan,Indonesia,DS54|DS55|DS59
+DS70_AB_1999,DS70,AB,WT/DS70/AB/R,original,1999-08-20,adopted,Canada - Aircraft,SCM,,Brazil,Canada,
+DS70_PANEL_1999,DS70,PANEL,WT/DS70/R,original,1999-08-20,adopted,Canada - Aircraft,SCM,,Brazil,Canada,
+DS70_AB_2000,DS70,AB,WT/DS70/AB/RW,compliance_21.5,2000-08-04,adopted,Canada - Aircraft,SCM,,Brazil,Canada,
+DS70_PANEL_2000,DS70,PANEL,WT/DS70/RW,compliance_21.5,2000-08-04,adopted,Canada - Aircraft,SCM,,Brazil,Canada,
+DS98_AB_2000,DS98,AB,WT/DS98/AB/R,original,2000-01-12,adopted,Korea - Dairy,SA,SG,European Communities,"Korea, Republic of",
+DS98_PANEL_2000,DS98,PANEL,WT/DS98/R,original,2000-01-12,adopted,Korea - Dairy,SA,SG,European Communities,"Korea, Republic of",
+DS99_PANEL_1999,DS99,PANEL,WT/DS99/R,original,1999-03-19,adopted,US - DRAMS,ADA,AD,"Korea, Republic of",United States,
+DS99_PANEL_2000,DS99,PANEL,WT/DS99/RW,compliance_21.5,2000-11-07,circulated,US - DRAMS,ADA,AD,"Korea, Republic of",United States,
+DS103_AB_1999,DS103,AB,WT/DS103/AB/R,original,1999-10-27,adopted,Canada - Dairy,SCM,,United States,Canada,
+DS103_PANEL_1999,DS103,PANEL,WT/DS103/R,original,1999-10-27,adopted,Canada - Dairy,SCM,,United States,Canada,
+DS103_AB_2001,DS103,AB,WT/DS103/AB/RW,compliance_21.5,2001-12-18,adopted,Canada - Dairy,SCM,,United States,Canada,
+DS103_PANEL_2001,DS103,PANEL,WT/DS103/RW,compliance_21.5,2001-12-18,adopted,Canada - Dairy,SCM,,United States,Canada,
+DS103_AB_2003,DS103,AB,WT/DS103/AB/RW2,compliance_21.5,2003-01-17,adopted,Canada - Dairy,SCM,,United States,Canada,
+DS103_PANEL_2003,DS103,PANEL,WT/DS103/RW2,compliance_21.5,2003-01-17,adopted,Canada - Dairy,SCM,,United States,Canada,
+DS108_AB_2000,DS108,AB,WT/DS108/AB/R,original,2000-03-20,adopted,US - FSC,SCM,,European Communities,United States,
+DS108_PANEL_2000,DS108,PANEL,WT/DS108/R,original,2000-03-20,adopted,US - FSC,SCM,,European Communities,United States,
+DS108_AB_2002,DS108,AB,WT/DS108/AB/RW,compliance_21.5,2002-01-29,adopted,US - FSC,SCM,,European Communities,United States,
+DS108_PANEL_2002,DS108,PANEL,WT/DS108/RW,compliance_21.5,2002-01-29,adopted,US - FSC,SCM,,European Communities,United States,
+DS108_AB_2006,DS108,AB,WT/DS108/AB/RW2,compliance_21.5,2006-03-14,adopted,US - FSC,SCM,,European Communities,United States,
+DS108_PANEL_2006,DS108,PANEL,WT/DS108/RW2,compliance_21.5,2006-03-14,adopted,US - FSC,SCM,,European Communities,United States,
+DS121_AB_2000,DS121,AB,WT/DS121/AB/R,original,2000-01-12,adopted,Argentina - Footwear (EC),SA,SG,European Communities,Argentina,
+DS121_PANEL_2000,DS121,PANEL,WT/DS121/R,original,2000-01-12,adopted,Argentina - Footwear (EC),SA,SG,European Communities,Argentina,
+DS122_AB_2001,DS122,AB,WT/DS122/AB/R,original,2001-04-05,adopted,Thailand - H-Beams,ADA,AD,Poland,Thailand,
+DS122_PANEL_2001,DS122,PANEL,WT/DS122/R,original,2001-04-05,adopted,Thailand - H-Beams,ADA,AD,Poland,Thailand,
+DS126_PANEL_1999,DS126,PANEL,WT/DS126/R,original,1999-06-16,adopted,Australia - Automotive Leather II,SCM,,United States,Australia,
+DS126_PANEL_2000,DS126,PANEL,WT/DS126/RW,compliance_21.5,2000-02-11,adopted,Australia - Automotive Leather II,SCM,,United States,Australia,
+DS132_PANEL_2000,DS132,PANEL,WT/DS132/R,original,2000-02-24,adopted,Mexico - Corn Syrup,ADA,AD,United States,Mexico,
+DS136_PANEL_,DS136,PANEL,WT/DS136/R,original,,circulated,US - 1916 Act,ADA,AD,European Communities,United States,
+DS136_AB_2000,DS136,AB,WT/DS136/AB/R,original,2000-09-26,adopted,US - 1916 Act,ADA,AD,European Communities,United States,DS162
+DS136_PANEL_2000,DS136,PANEL,WT/DS136/R,original,2000-09-26,adopted,US - 1916 Act,ADA,AD,European Communities,United States,DS162
+DS138_AB_2000,DS138,AB,WT/DS138/AB/R,original,2000-06-07,adopted,US - Lead and Bismuth II,SCM,CVD,European Communities,United States,
+DS138_PANEL_2000,DS138,PANEL,WT/DS138/R,original,2000-06-07,adopted,US - Lead and Bismuth II,SCM,CVD,European Communities,United States,
+DS139_AB_2000,DS139,AB,WT/DS139/AB/R,original,2000-06-19,adopted,Canada - Autos,SCM,,Japan,Canada,DS142
+DS139_PANEL_2000,DS139,PANEL,WT/DS139/R,original,2000-06-19,adopted,Canada - Autos,SCM,,Japan,Canada,DS142
+DS141_AB_2001,DS141,AB,WT/DS141/AB/R,original,2001-03-12,adopted,EC - Bed Linen,ADA,AD,India,European Communities,
+DS141_PANEL_2001,DS141,PANEL,WT/DS141/R,original,2001-03-12,adopted,EC - Bed Linen,ADA,AD,India,European Communities,
+DS142_AB_2000,DS142,AB,WT/DS142/AB/R,original,2000-06-19,adopted,Canada - Autos,SCM,,European Communities,Canada,DS139
+DS142_PANEL_2000,DS142,PANEL,WT/DS142/R,original,2000-06-19,adopted,Canada - Autos,SCM,,European Communities,Canada,DS139
+DS156_PANEL_2000,DS156,PANEL,WT/DS156/R,original,2000-11-17,adopted,Guatemala - Cement II,ADA,AD,Mexico,Guatemala,
+DS162_AB_2000,DS162,AB,WT/DS162/AB/R,original,2000-09-26,adopted,US - 1916 Act,ADA,AD,Japan,United States,DS136
+DS162_PANEL_2000,DS162,PANEL,WT/DS162/R,original,2000-09-26,adopted,US - 1916 Act,ADA,AD,Japan,United States,DS136
+DS166_AB_2001,DS166,AB,WT/DS166/AB/R,original,2001-01-19,adopted,US - Wheat Gluten,SA,SG,European Communities,United States,
+DS166_PANEL_2001,DS166,PANEL,WT/DS166/R,original,2001-01-19,adopted,US - Wheat Gluten,SA,SG,European Communities,United States,
+DS177_AB_2001,DS177,AB,WT/DS177/AB/R,original,2001-05-16,adopted,US - Lamb,SA,SG,New Zealand,United States,DS178
+DS177_PANEL_2001,DS177,PANEL,WT/DS177/R,original,2001-05-16,adopted,US - Lamb,SA,SG,New Zealand,United States,DS178
+DS178_AB_2001,DS178,AB,WT/DS178/AB/R,original,2001-05-16,adopted,US - Lamb,SA,SG,Australia,United States,DS177
+DS178_PANEL_2001,DS178,PANEL,WT/DS178/R,original,2001-05-16,adopted,US - Lamb,SA,SG,Australia,United States,DS177
+DS179_PANEL_2001,DS179,PANEL,WT/DS179/R,original,2001-02-01,adopted,US - Stainless Steel (Korea),ADA,AD,"Korea, Republic of",United States,
+DS184_AB_2001,DS184,AB,WT/DS184/AB/R,original,2001-08-23,adopted,US - Hot-Rolled Steel,ADA,AD,Japan,United States,
+DS184_PANEL_2001,DS184,PANEL,WT/DS184/R,original,2001-08-23,adopted,US - Hot-Rolled Steel,ADA,AD,Japan,United States,
+DS189_PANEL_2001,DS189,PANEL,WT/DS189/R,original,2001-11-05,adopted,Argentina - Ceramic Tiles,ADA,AD,European Communities,Argentina,
+DS194_PANEL_2001,DS194,PANEL,WT/DS194/R,original,2001-08-23,adopted,US - Export Restraints,SCM,,Canada,United States,
+DS202_AB_2002,DS202,AB,WT/DS202/AB/R,original,2002-03-08,adopted,US - Line Pipe,SA,SG,"Korea, Republic of",United States,
+DS202_PANEL_2002,DS202,PANEL,WT/DS202/R,original,2002-03-08,adopted,US - Line Pipe,SA,SG,"Korea, Republic of",United States,
+DS206_PANEL_2002,DS206,PANEL,WT/DS206/R,original,2002-07-29,adopted,US - Steel Plate,ADA,AD|CVD,India,United States,
+DS207_AB_2002,DS207,AB,WT/DS207/AB/R,original,2002-10-23,adopted,Chile - Price Band System,SA,SG,Argentina,Chile,
+DS207_PANEL_2002,DS207,PANEL,WT/DS207/R,original,2002-10-23,adopted,Chile - Price Band System,SA,SG,Argentina,Chile,
+DS207_AB_2007,DS207,AB,WT/DS207/AB/RW,compliance_21.5,2007-05-22,adopted,Chile - Price Band System,SA,SG,Argentina,Chile,
+DS207_PANEL_2007,DS207,PANEL,WT/DS207/RW,compliance_21.5,2007-05-22,adopted,Chile - Price Band System,SA,SG,Argentina,Chile,
+DS211_PANEL_2002,DS211,PANEL,WT/DS211/R,original,2002-10-01,adopted,Egypt - Steel Rebar,ADA,AD,Turkey,Egypt,
+DS212_AB_2003,DS212,AB,WT/DS212/AB/R,original,2003-01-08,adopted,US - Countervailing Measures on Certain EC Products,SCM,CVD,European Communities,United States,
+DS212_PANEL_2003,DS212,PANEL,WT/DS212/R,original,2003-01-08,adopted,US - Countervailing Measures on Certain EC Products,SCM,CVD,European Communities,United States,
+DS212_PANEL_2005,DS212,PANEL,WT/DS212/RW,compliance_21.5,2005-09-27,adopted,US - Countervailing Measures on Certain EC Products,SCM,CVD,European Communities,United States,
+DS213_AB_2002,DS213,AB,WT/DS213/AB/R,original,2002-12-19,adopted,US - Carbon Steel,SCM,CVD,European Communities,United States,
+DS213_PANEL_2002,DS213,PANEL,WT/DS213/R,original,2002-12-19,adopted,US - Carbon Steel,SCM,CVD,European Communities,United States,
+DS217_AB_2003,DS217,AB,WT/DS217/AB/R,original,2003-01-27,adopted,US - Offset Act (Byrd Amendment),ADA|SCM,,"Australia; Brazil; Chile; European Communities; India; Indonesia; Japan; Korea, Republic of; Thailand",United States,DS234
+DS217_PANEL_2003,DS217,PANEL,WT/DS217/R,original,2003-01-27,adopted,US - Offset Act (Byrd Amendment),ADA|SCM,,"Australia; Brazil; Chile; European Communities; India; Indonesia; Japan; Korea, Republic of; Thailand",United States,DS234
+DS219_AB_2003,DS219,AB,WT/DS219/AB/R,original,2003-08-18,adopted,EC - Tube or Pipe Fittings,ADA,AD,Brazil,European Communities,
+DS219_PANEL_2003,DS219,PANEL,WT/DS219/R,original,2003-08-18,adopted,EC - Tube or Pipe Fittings,ADA,AD,Brazil,European Communities,
+DS221_PANEL_2002,DS221,PANEL,WT/DS221/R,original,2002-08-30,adopted,US - Section 129(c)(1) URAA,ADA|SCM,,Canada,United States,
+DS222_PANEL_2002,DS222,PANEL,WT/DS222/R,original,2002-02-19,adopted,Canada - Aircraft Credits and Guarantees,SCM,,Brazil,Canada,
+DS234_AB_2003,DS234,AB,WT/DS234/AB/R,original,2003-01-27,adopted,US - Offset Act (Byrd Amendment),ADA|SCM,,Canada; Mexico,United States,DS217
+DS234_PANEL_2003,DS234,PANEL,WT/DS234/R,original,2003-01-27,adopted,US - Offset Act (Byrd Amendment),ADA|SCM,,Canada; Mexico,United States,DS217
+DS236_PANEL_2002,DS236,PANEL,WT/DS236/R,original,2002-11-01,adopted,US - Softwood Lumber III,SCM,,Canada,United States,
+DS238_PANEL_2003,DS238,PANEL,WT/DS238/R,original,2003-04-15,adopted,Argentina - Preserved Peaches,SA,SG,Chile,Argentina,
+DS241_PANEL_2003,DS241,PANEL,WT/DS241/R,original,2003-05-19,adopted,Argentina - Poultry Anti-Dumping Duties,ADA,AD,Brazil,Argentina,
+DS244_AB_2004,DS244,AB,WT/DS244/AB/R,original,2004-01-09,adopted,US - Corrosion-Resistant Steel Sunset Review,ADA,AD,Japan,United States,
+DS244_PANEL_2004,DS244,PANEL,WT/DS244/R,original,2004-01-09,adopted,US - Corrosion-Resistant Steel Sunset Review,ADA,AD,Japan,United States,
+DS248_AB_2003,DS248,AB,WT/DS248/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,European Communities,United States,DS249|DS251|DS252|DS253|DS254|DS258|DS259
+DS248_PANEL_2003,DS248,PANEL,WT/DS248/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,European Communities,United States,DS249|DS251|DS252|DS253|DS254|DS258|DS259
+DS249_AB_2003,DS249,AB,WT/DS249/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Japan,United States,DS248|DS251|DS252|DS253|DS254|DS258|DS259
+DS249_PANEL_2003,DS249,PANEL,WT/DS249/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Japan,United States,DS248|DS251|DS252|DS253|DS254|DS258|DS259
+DS251_AB_2003,DS251,AB,WT/DS251/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,"Korea, Republic of",United States,DS248|DS249|DS252|DS253|DS254|DS258|DS259
+DS251_PANEL_2003,DS251,PANEL,WT/DS251/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,"Korea, Republic of",United States,DS248|DS249|DS252|DS253|DS254|DS258|DS259
+DS252_AB_2003,DS252,AB,WT/DS252/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,China,United States,DS248|DS249|DS251|DS253|DS254|DS258|DS259
+DS252_PANEL_2003,DS252,PANEL,WT/DS252/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,China,United States,DS248|DS249|DS251|DS253|DS254|DS258|DS259
+DS253_AB_2003,DS253,AB,WT/DS253/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Switzerland,United States,DS248|DS249|DS251|DS252|DS254|DS258|DS259
+DS253_PANEL_2003,DS253,PANEL,WT/DS253/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Switzerland,United States,DS248|DS249|DS251|DS252|DS254|DS258|DS259
+DS254_AB_2003,DS254,AB,WT/DS254/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Norway,United States,DS248|DS249|DS251|DS252|DS253|DS258|DS259
+DS254_PANEL_2003,DS254,PANEL,WT/DS254/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Norway,United States,DS248|DS249|DS251|DS252|DS253|DS258|DS259
+DS257_AB_2004,DS257,AB,WT/DS257/AB/R,original,2004-02-17,adopted,US - Softwood Lumber IV,SCM,CVD,Canada,United States,
+DS257_PANEL_2004,DS257,PANEL,WT/DS257/R,original,2004-02-17,adopted,US - Softwood Lumber IV,SCM,CVD,Canada,United States,
+DS257_AB_2005,DS257,AB,WT/DS257/AB/RW,compliance_21.5,2005-12-20,adopted,US - Softwood Lumber IV,SCM,CVD,Canada,United States,
+DS257_PANEL_2005,DS257,PANEL,WT/DS257/RW,compliance_21.5,2005-12-20,adopted,US - Softwood Lumber IV,SCM,CVD,Canada,United States,
+DS258_AB_2003,DS258,AB,WT/DS258/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,New Zealand,United States,DS248|DS249|DS251|DS252|DS253|DS254|DS259
+DS258_PANEL_2003,DS258,PANEL,WT/DS258/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,New Zealand,United States,DS248|DS249|DS251|DS252|DS253|DS254|DS259
+DS259_AB_2003,DS259,AB,WT/DS259/AB/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Brazil,United States,DS248|DS249|DS251|DS252|DS253|DS254|DS258
+DS259_PANEL_2003,DS259,PANEL,WT/DS259/R,original,2003-12-10,adopted,US - Steel Safeguards,SA,SG,Brazil,United States,DS248|DS249|DS251|DS252|DS253|DS254|DS258
+DS264_AB_2004,DS264,AB,WT/DS264/AB/R,original,2004-08-31,adopted,US - Softwood Lumber V,ADA,,Canada,United States,
+DS264_PANEL_2004,DS264,PANEL,WT/DS264/R,original,2004-08-31,adopted,US - Softwood Lumber V,ADA,,Canada,United States,
+DS264_AB_2006,DS264,AB,WT/DS264/AB/RW,compliance_21.5,2006-09-01,adopted,US - Softwood Lumber V,ADA,,Canada,United States,
+DS264_PANEL_2006,DS264,PANEL,WT/DS264/RW,compliance_21.5,2006-09-01,adopted,US - Softwood Lumber V,ADA,,Canada,United States,
+DS265_AB_2005,DS265,AB,WT/DS265/AB/R,original,2005-05-19,adopted,EC - Export Subsidies on Sugar,SCM,,Australia,European Communities,DS266|DS283
+DS265_PANEL_2005,DS265,PANEL,WT/DS265/R,original,2005-05-19,adopted,EC - Export Subsidies on Sugar,SCM,,Australia,European Communities,DS266|DS283
+DS266_AB_2005,DS266,AB,WT/DS266/AB/R,original,2005-05-19,adopted,EC - Export Subsidies on Sugar,SCM,,Brazil,European Communities,DS265|DS283
+DS266_PANEL_2005,DS266,PANEL,WT/DS266/R,original,2005-05-19,adopted,EC - Export Subsidies on Sugar,SCM,,Brazil,European Communities,DS265|DS283
+DS267_AB_2005,DS267,AB,WT/DS267/AB/R,original,2005-03-21,adopted,US - Upland Cotton,SCM,,Brazil,United States,
+DS267_PANEL_2005,DS267,PANEL,WT/DS267/R,original,2005-03-21,adopted,US - Upland Cotton,SCM,,Brazil,United States,
+DS267_AB_2008,DS267,AB,WT/DS267/AB/RW,compliance_21.5,2008-06-20,adopted,US - Upland Cotton,SCM,,Brazil,United States,
+DS267_PANEL_2008,DS267,PANEL,WT/DS267/RW,compliance_21.5,2008-06-20,adopted,US - Upland Cotton,SCM,,Brazil,United States,
+DS268_AB_2004,DS268,AB,WT/DS268/AB/R,original,2004-12-17,adopted,US - Oil Country Tubular Goods Sunset Reviews,ADA,AD,Argentina,United States,
+DS268_PANEL_2004,DS268,PANEL,WT/DS268/R,original,2004-12-17,adopted,US - Oil Country Tubular Goods Sunset Reviews,ADA,AD,Argentina,United States,
+DS268_AB_2007,DS268,AB,WT/DS268/AB/RW,compliance_21.5,2007-05-11,adopted,US - Oil Country Tubular Goods Sunset Reviews,ADA,AD,Argentina,United States,
+DS268_PANEL_2007,DS268,PANEL,WT/DS268/RW,compliance_21.5,2007-05-11,adopted,US - Oil Country Tubular Goods Sunset Reviews,ADA,AD,Argentina,United States,
+DS273_PANEL_2005,DS273,PANEL,WT/DS273/R,original,2005-04-11,adopted,Korea - Commercial Vessels,SCM,,European Communities,"Korea, Republic of",
+DS277_PANEL_2004,DS277,PANEL,WT/DS277/R,original,2004-04-26,adopted,US - Softwood Lumber VI,ADA|SCM,,Canada,United States,
+DS277_AB_2006,DS277,AB,WT/DS277/AB/RW,compliance_21.5,2006-05-09,adopted,US - Softwood Lumber VI,ADA|SCM,,Canada,United States,
+DS277_PANEL_2006,DS277,PANEL,WT/DS277/RW,compliance_21.5,2006-05-09,adopted,US - Softwood Lumber VI,ADA|SCM,,Canada,United States,
+DS282_AB_2005,DS282,AB,WT/DS282/AB/R,original,2005-11-28,adopted,US - Anti-Dumping Measures on Oil Country Tubular Goods,ADA,AD,Mexico,United States,
+DS282_PANEL_2005,DS282,PANEL,WT/DS282/R,original,2005-11-28,adopted,US - Anti-Dumping Measures on Oil Country Tubular Goods,ADA,AD,Mexico,United States,
+DS283_AB_2005,DS283,AB,WT/DS283/AB/R,original,2005-05-19,adopted,EC - Export Subsidies on Sugar,SCM,,Thailand,European Communities,DS265|DS266
+DS283_PANEL_2005,DS283,PANEL,WT/DS283/R,original,2005-05-19,adopted,EC - Export Subsidies on Sugar,SCM,,Thailand,European Communities,DS265|DS266
+DS294_AB_2006,DS294,AB,WT/DS294/AB/R,original,2006-05-09,adopted,US - Zeroing (EC),ADA,,European Communities,United States,
+DS294_PANEL_2006,DS294,PANEL,WT/DS294/R,original,2006-05-09,adopted,US - Zeroing (EC),ADA,,European Communities,United States,
+DS294_AB_2009,DS294,AB,WT/DS294/AB/RW,compliance_21.5,2009-06-11,adopted,US - Zeroing (EC),ADA,,European Communities,United States,
+DS294_PANEL_2009,DS294,PANEL,WT/DS294/RW,compliance_21.5,2009-06-11,adopted,US - Zeroing (EC),ADA,,European Communities,United States,
+DS295_AB_2005,DS295,AB,WT/DS295/AB/R,original,2005-12-20,adopted,Mexico - Anti-Dumping Measures on Rice,ADA|SCM,AD,United States,Mexico,
+DS295_PANEL_2005,DS295,PANEL,WT/DS295/R,original,2005-12-20,adopted,Mexico - Anti-Dumping Measures on Rice,ADA|SCM,AD,United States,Mexico,
+DS296_AB_2005,DS296,AB,WT/DS296/AB/R,original,2005-07-20,adopted,US - Countervailing Duty Investigation on DRAMS,SCM,CVD,"Korea, Republic of",United States,
+DS296_PANEL_2005,DS296,PANEL,WT/DS296/R,original,2005-07-20,adopted,US - Countervailing Duty Investigation on DRAMS,SCM,CVD,"Korea, Republic of",United States,
+DS299_PANEL_2005,DS299,PANEL,WT/DS299/R,original,2005-08-03,adopted,EC - Countervailing Measures on DRAM Chips,SCM,CVD,"Korea, Republic of",European Communities,
+DS301_PANEL_2005,DS301,PANEL,WT/DS301/R,original,2005-06-20,adopted,EC - Commercial Vessels,SCM,,"Korea, Republic of",European Communities,
+DS312_PANEL_2005,DS312,PANEL,WT/DS312/R,original,2005-11-28,adopted,Korea - Certain Paper,ADA,AD,Indonesia,"Korea, Republic of",
+DS312_PANEL_2007,DS312,PANEL,WT/DS312/RW,compliance_21.5,2007-10-22,adopted,Korea - Certain Paper,ADA,AD,Indonesia,"Korea, Republic of",
+DS316_AB_2011,DS316,AB,WT/DS316/AB/R,original,2011-06-01,adopted,EC and certain member States - Large Civil Aircraft,SCM,,United States,European Communities; France; Germany; Spain; United Kingdom,
+DS316_PANEL_2011,DS316,PANEL,WT/DS316/R,original,2011-06-01,adopted,EC and certain member States - Large Civil Aircraft,SCM,,United States,European Communities; France; Germany; Spain; United Kingdom,
+DS316_AB_2018,DS316,AB,WT/DS316/AB/RW,compliance_21.5,2018-05-28,adopted,EC and certain member States - Large Civil Aircraft,SCM,,United States,European Communities; France; Germany; Spain; United Kingdom,
+DS316_PANEL_2018,DS316,PANEL,WT/DS316/RW,compliance_21.5,2018-05-28,adopted,EC and certain member States - Large Civil Aircraft,SCM,,United States,European Communities; France; Germany; Spain; United Kingdom,
+DS316_PANEL_2019,DS316,PANEL,WT/DS316/RW2,compliance_21.5,2019-12-02,circulated,EC and certain member States - Large Civil Aircraft,SCM,,United States,European Communities; France; Germany; Spain; United Kingdom,
+DS322_AB_2007,DS322,AB,WT/DS322/AB/R,original,2007-01-23,adopted,US - Zeroing (Japan),ADA,,Japan,United States,
+DS322_PANEL_2007,DS322,PANEL,WT/DS322/R,original,2007-01-23,adopted,US - Zeroing (Japan),ADA,,Japan,United States,
+DS322_AB_2009,DS322,AB,WT/DS322/AB/RW,compliance_21.5,2009-08-31,adopted,US - Zeroing (Japan),ADA,,Japan,United States,
+DS322_PANEL_2009,DS322,PANEL,WT/DS322/RW,compliance_21.5,2009-08-31,adopted,US - Zeroing (Japan),ADA,,Japan,United States,
+DS331_PANEL_2007,DS331,PANEL,WT/DS331/R,original,2007-07-24,adopted,Mexico - Steel Pipes and Tubes,ADA,AD,Guatemala,Mexico,
+DS335_PANEL_2007,DS335,PANEL,WT/DS335/R,original,2007-02-20,adopted,US - Shrimp (Ecuador),ADA,AD,Ecuador,United States,
+DS336_AB_2007,DS336,AB,WT/DS336/AB/R,original,2007-12-17,adopted,Japan - DRAMs (Korea),SCM,CVD,"Korea, Republic of",Japan,
+DS336_PANEL_2007,DS336,PANEL,WT/DS336/R,original,2007-12-17,adopted,Japan - DRAMs (Korea),SCM,CVD,"Korea, Republic of",Japan,
+DS337_PANEL_2008,DS337,PANEL,WT/DS337/R,original,2008-01-15,adopted,EC - Salmon (Norway),ADA,AD,Norway,European Communities,
+DS339_AB_2009,DS339,AB,WT/DS339/AB/R,original,2009-01-12,adopted,China - Auto Parts,SCM,,European Communities,China,DS340|DS342
+DS339_PANEL_2009,DS339,PANEL,WT/DS339/R,original,2009-01-12,adopted,China - Auto Parts,SCM,,European Communities,China,DS340|DS342
+DS340_AB_2009,DS340,AB,WT/DS340/AB/R,original,2009-01-12,adopted,China - Auto Parts,SCM,,United States,China,DS339|DS342
+DS340_PANEL_2009,DS340,PANEL,WT/DS340/R,original,2009-01-12,adopted,China - Auto Parts,SCM,,United States,China,DS339|DS342
+DS341_PANEL_2008,DS341,PANEL,WT/DS341/R,original,2008-10-21,adopted,Mexico - Olive Oil,SCM,CVD,European Communities,Mexico,
+DS342_AB_2009,DS342,AB,WT/DS342/AB/R,original,2009-01-12,adopted,China - Auto Parts,SCM,,Canada,China,DS339|DS340
+DS342_PANEL_2009,DS342,PANEL,WT/DS342/R,original,2009-01-12,adopted,China - Auto Parts,SCM,,Canada,China,DS339|DS340
+DS343_AB_2008,DS343,AB,WT/DS343/AB/R,original,2008-08-01,adopted,US - Shrimp (Thailand) / US - Customs Bond Directive,ADA,AD|CVD,Thailand,United States,
+DS343_PANEL_2008,DS343,PANEL,WT/DS343/R,original,2008-08-01,adopted,US - Shrimp (Thailand) / US - Customs Bond Directive,ADA,AD|CVD,Thailand,United States,
+DS344_AB_2008,DS344,AB,WT/DS344/AB/R,original,2008-05-20,adopted,US - Stainless Steel (Mexico),ADA,AD,Mexico,United States,
+DS344_PANEL_2008,DS344,PANEL,WT/DS344/R,original,2008-05-20,adopted,US - Stainless Steel (Mexico),ADA,AD,Mexico,United States,
+DS344_PANEL_2013,DS344,PANEL,WT/DS344/RW,compliance_21.5,2013-05-06,circulated,US - Stainless Steel (Mexico),ADA,AD,Mexico,United States,
+DS345_AB_2008,DS345,AB,WT/DS345/AB/R,original,2008-08-01,adopted,US - Customs Bond Directive,ADA|SCM,AD|CVD,India,United States,
+DS345_PANEL_2008,DS345,PANEL,WT/DS345/R,original,2008-08-01,adopted,US - Customs Bond Directive,ADA|SCM,AD|CVD,India,United States,
+DS350_AB_2009,DS350,AB,WT/DS350/AB/R,original,2009-02-19,adopted,US - Continued Zeroing,ADA,,European Communities,United States,
+DS350_PANEL_2009,DS350,PANEL,WT/DS350/R,original,2009-02-19,adopted,US - Continued Zeroing,ADA,,European Communities,United States,
+DS353_AB_2012,DS353,AB,WT/DS353/AB/R,original,2012-03-23,adopted,complaint),SCM,,European Communities,United States,
+DS353_PANEL_2012,DS353,PANEL,WT/DS353/R,original,2012-03-23,adopted,complaint),SCM,,European Communities,United States,
+DS353_AB_2019,DS353,AB,WT/DS353/AB/RW,compliance_21.5,2019-04-11,adopted,complaint),SCM,,European Communities,United States,
+DS353_PANEL_2019,DS353,PANEL,WT/DS353/RW,compliance_21.5,2019-04-11,adopted,complaint),SCM,,European Communities,United States,
+DS379_AB_2011,DS379,AB,WT/DS379/AB/R,original,2011-03-25,adopted,US - Anti-Dumping and Countervailing Duties (China),ADA|SCM,AD|CVD,China,United States,
+DS379_PANEL_2011,DS379,PANEL,WT/DS379/R,original,2011-03-25,adopted,US - Anti-Dumping and Countervailing Duties (China),ADA|SCM,AD|CVD,China,United States,
+DS382_PANEL_2011,DS382,PANEL,WT/DS382/R,original,2011-06-17,adopted,US - Orange Juice (Brazil),ADA,AD,Brazil,United States,
+DS383_PANEL_2010,DS383,PANEL,WT/DS383/R,original,2010-02-18,adopted,US - Anti-Dumping Measures on PET Bags,ADA,AD,Thailand,United States,
+DS397_AB_2011,DS397,AB,WT/DS397/AB/R,original,2011-07-28,adopted,EC - Fasteners (China),ADA,AD,China,European Communities,
+DS397_PANEL_2011,DS397,PANEL,WT/DS397/R,original,2011-07-28,adopted,EC - Fasteners (China),ADA,AD,China,European Communities,
+DS397_AB_2016,DS397,AB,WT/DS397/AB/RW,compliance_21.5,2016-02-12,adopted,EC - Fasteners (China),ADA,AD,China,European Communities,
+DS397_PANEL_2016,DS397,PANEL,WT/DS397/RW,compliance_21.5,2016-02-12,adopted,EC - Fasteners (China),ADA,AD,China,European Communities,
+DS399_AB_2011,DS399,AB,WT/DS399/AB/R,original,2011-10-05,adopted,US - Tyres (China),SA,,China,United States,
+DS399_PANEL_2011,DS399,PANEL,WT/DS399/R,original,2011-10-05,adopted,US - Tyres (China),SA,,China,United States,
+DS402_PANEL_2011,DS402,PANEL,WT/DS402/R,original,2011-02-24,adopted,US - Zeroing (Korea),ADA,AD,"Korea, Republic of",United States,
+DS404_PANEL_2011,DS404,PANEL,WT/DS404/R,original,2011-09-02,adopted,US - Shrimp (Viet Nam),ADA,AD,Viet Nam,United States,
+DS405_PANEL_2012,DS405,PANEL,WT/DS405/R,original,2012-02-22,adopted,EU - Footwear (China),ADA,AD,China,European Union,
+DS412_AB_2013,DS412,AB,WT/DS412/AB/R,original,2013-05-24,adopted,Canada - Renewable Energy / Canada - Feed-in Tariff Program,SCM,,Japan,Canada,DS426
+DS412_PANEL_2013,DS412,PANEL,WT/DS412/R,original,2013-05-24,adopted,Canada - Renewable Energy / Canada - Feed-in Tariff Program,SCM,,Japan,Canada,DS426
+DS414_AB_2012,DS414,AB,WT/DS414/AB/R,original,2012-11-16,adopted,China - GOES,ADA|SCM,AD|CVD,United States,China,
+DS414_PANEL_2012,DS414,PANEL,WT/DS414/R,original,2012-11-16,adopted,China - GOES,ADA|SCM,AD|CVD,United States,China,
+DS414_PANEL_2015,DS414,PANEL,WT/DS414/RW,compliance_21.5,2015-08-31,adopted,China - GOES,ADA|SCM,AD|CVD,United States,China,
+DS415_PANEL_2012,DS415,PANEL,WT/DS415/R,original,2012-02-22,adopted,Dominican Republic - Safeguard Measures,SA,SG,Costa Rica,Dominican Republic,DS416|DS417|DS418
+DS416_PANEL_2012,DS416,PANEL,WT/DS416/R,original,2012-02-22,adopted,Dominican Republic - Safeguard Measures,SA,SG,Guatemala,Dominican Republic,DS415|DS417|DS418
+DS417_PANEL_2012,DS417,PANEL,WT/DS417/R,original,2012-02-22,adopted,Dominican Republic - Safeguard Measures,SA,SG,Honduras,Dominican Republic,DS415|DS416|DS418
+DS418_PANEL_2012,DS418,PANEL,WT/DS418/R,original,2012-02-22,adopted,Dominican Republic - Safeguard Measures,SA,SG,El Salvador,Dominican Republic,DS415|DS416|DS417
+DS422_PANEL_2012,DS422,PANEL,WT/DS422/R,original,2012-07-23,adopted,US - Shrimp and Sawblades,ADA,AD,China,United States,
+DS425_PANEL_2013,DS425,PANEL,WT/DS425/R,original,2013-04-24,adopted,China - X-Ray Equipment,ADA,AD,European Union,China,
+DS426_AB_2013,DS426,AB,WT/DS426/AB/R,original,2013-05-24,adopted,Canada - Renewable Energy / Canada - Feed-in Tariff Program,SCM,,European Union,Canada,DS412
+DS426_PANEL_2013,DS426,PANEL,WT/DS426/R,original,2013-05-24,adopted,Canada - Renewable Energy / Canada - Feed-in Tariff Program,SCM,,European Union,Canada,DS412
+DS427_PANEL_2013,DS427,PANEL,WT/DS427/R,original,2013-09-25,adopted,China - Broiler Products,ADA|SCM,AD|CVD,United States,China,
+DS427_PANEL_2018,DS427,PANEL,WT/DS427/RW,compliance_21.5,2018-02-28,adopted,China - Broiler Products,ADA|SCM,AD|CVD,United States,China,
+DS429_AB_2015,DS429,AB,WT/DS429/AB/R,original,2015-04-22,adopted,US - Shrimp II (Viet Nam),ADA,AD,Viet Nam,United States,
+DS429_PANEL_2015,DS429,PANEL,WT/DS429/R,original,2015-04-22,adopted,US - Shrimp II (Viet Nam),ADA,AD,Viet Nam,United States,
+DS436_AB_2014,DS436,AB,WT/DS436/AB/R,original,2014-12-19,adopted,US - Carbon Steel (India),SCM,CVD,India,United States,
+DS436_PANEL_2014,DS436,PANEL,WT/DS436/R,original,2014-12-19,adopted,US - Carbon Steel (India),SCM,CVD,India,United States,
+DS436_PANEL_2019,DS436,PANEL,WT/DS436/RW,compliance_21.5,2019-11-15,circulated,US - Carbon Steel (India),SCM,CVD,India,United States,
+DS437_AB_2015,DS437,AB,WT/DS437/AB/R,original,2015-01-16,adopted,US - Countervailing Measures (China),SCM,CVD,China,United States,
+DS437_PANEL_2015,DS437,PANEL,WT/DS437/R,original,2015-01-16,adopted,US - Countervailing Measures (China),SCM,CVD,China,United States,
+DS437_AB_2019,DS437,AB,WT/DS437/AB/RW,compliance_21.5,2019-08-15,adopted,US - Countervailing Measures (China),SCM,CVD,China,United States,
+DS437_PANEL_2019,DS437,PANEL,WT/DS437/RW,compliance_21.5,2019-08-15,adopted,US - Countervailing Measures (China),SCM,CVD,China,United States,
+DS440_PANEL_2014,DS440,PANEL,WT/DS440/R,original,2014-06-18,adopted,China - Autos (US),ADA|SCM,AD|CVD,United States,China,
+DS442_AB_2017,DS442,AB,WT/DS442/AB/R,original,2017-09-29,adopted,EU - Fatty Alcohols (Indonesia),ADA,AD,Indonesia,European Union,
+DS442_PANEL_2017,DS442,PANEL,WT/DS442/R,original,2017-09-29,adopted,EU - Fatty Alcohols (Indonesia),ADA,AD,Indonesia,European Union,
+DS449_AB_2014,DS449,AB,WT/DS449/AB/R,original,2014-07-22,adopted,US - Countervailing and Anti-Dumping Measures (China),ADA|SCM,AD|CVD,China,United States,
+DS449_PANEL_2014,DS449,PANEL,WT/DS449/R,original,2014-07-22,adopted,US - Countervailing and Anti-Dumping Measures (China),ADA|SCM,AD|CVD,China,United States,
+DS454_AB_2015,DS454,AB,WT/DS454/AB/R,original,2015-10-28,adopted,China - HP-SSST (Japan) / China - HP-SSST (EU),ADA,AD,Japan,China,DS460
+DS454_PANEL_2015,DS454,PANEL,WT/DS454/R,original,2015-10-28,adopted,China - HP-SSST (Japan) / China - HP-SSST (EU),ADA,AD,Japan,China,DS460
+DS460_AB_2015,DS460,AB,WT/DS460/AB/R,original,2015-10-28,adopted,China - HP-SSST (Japan) / China - HP-SSST (EU),ADA,AD,European Union,China,DS454
+DS460_PANEL_2015,DS460,PANEL,WT/DS460/R,original,2015-10-28,adopted,China - HP-SSST (Japan) / China - HP-SSST (EU),ADA,AD,European Union,China,DS454
+DS464_AB_2016,DS464,AB,WT/DS464/AB/R,original,2016-09-26,adopted,US - Washing Machines,ADA|SCM,AD|CVD,"Korea, Republic of",United States,
+DS464_PANEL_2016,DS464,PANEL,WT/DS464/R,original,2016-09-26,adopted,US - Washing Machines,ADA|SCM,AD|CVD,"Korea, Republic of",United States,
+DS468_PANEL_2015,DS468,PANEL,WT/DS468/R,original,2015-07-20,adopted,Ukraine - Passenger Cars,SA,SG,Japan,Ukraine,
+DS471_AB_2017,DS471,AB,WT/DS471/AB/R,original,2017-05-22,adopted,US - Anti-Dumping Methodologies (China),ADA,AD,China,United States,
+DS471_PANEL_2017,DS471,PANEL,WT/DS471/R,original,2017-05-22,adopted,US - Anti-Dumping Methodologies (China),ADA,AD,China,United States,
+DS472_AB_2019,DS472,AB,WT/DS472/AB/R,original,2019-01-11,adopted,Brazil - Taxation,SCM,,European Union,Brazil,DS497
+DS472_PANEL_2019,DS472,PANEL,WT/DS472/R,original,2019-01-11,adopted,Brazil - Taxation,SCM,,European Union,Brazil,DS497
+DS473_AB_2016,DS473,AB,WT/DS473/AB/R,original,2016-10-26,adopted,EU - Biodiesel (Argentina),ADA,AD,Argentina,European Union,
+DS473_PANEL_2016,DS473,PANEL,WT/DS473/R,original,2016-10-26,adopted,EU - Biodiesel (Argentina),ADA,AD,Argentina,European Union,
+DS479_AB_2018,DS479,AB,WT/DS479/AB/R,original,2018-04-09,adopted,Russia - Commercial Vehicles,ADA,AD,European Union,Russian Federation,
+DS479_PANEL_2018,DS479,PANEL,WT/DS479/R,original,2018-04-09,adopted,Russia - Commercial Vehicles,ADA,AD,European Union,Russian Federation,
+DS480_PANEL_2018,DS480,PANEL,WT/DS480/R,original,2018-02-28,adopted,EU - Biodiesel (Indonesia),ADA,AD,Indonesia,European Union,
+DS482_PANEL_2017,DS482,PANEL,WT/DS482/R,original,2017-01-25,adopted,Canada - Welded Pipe,ADA,AD,Chinese Taipei,Canada,
+DS483_PANEL_2017,DS483,PANEL,WT/DS483/R,original,2017-05-22,adopted,China - Cellulose Pulp,ADA,AD,Canada,China,
+DS486_AB_2018,DS486,AB,WT/DS486/AB/R,original,2018-05-28,adopted,EU - PET (Pakistan),SCM,CVD,Pakistan,European Union,
+DS486_PANEL_2018,DS486,PANEL,WT/DS486/R,original,2018-05-28,adopted,EU - PET (Pakistan),SCM,CVD,Pakistan,European Union,
+DS487_AB_2017,DS487,AB,WT/DS487/AB/R,original,2017-09-22,adopted,US - Tax Incentives,SCM,,European Union,United States,
+DS487_PANEL_2017,DS487,PANEL,WT/DS487/R,original,2017-09-22,adopted,US - Tax Incentives,SCM,,European Union,United States,
+DS488_PANEL_2018,DS488,PANEL,WT/DS488/R,original,2018-01-12,adopted,US - OCTG (Korea),ADA,AD,"Korea, Republic of",United States,
+DS490_AB_2018,DS490,AB,WT/DS490/AB/R,original,2018-08-27,adopted,Indonesia - Iron or Steel Products,SA,SG,Chinese Taipei,Indonesia,DS496
+DS490_PANEL_2018,DS490,PANEL,WT/DS490/R,original,2018-08-27,adopted,Indonesia - Iron or Steel Products,SA,SG,Chinese Taipei,Indonesia,DS496
+DS491_PANEL_2018,DS491,PANEL,WT/DS491/R,original,2018-01-22,adopted,US - Coated Paper (Indonesia),ADA|SCM,AD|CVD,Indonesia,United States,
+DS493_AB_2019,DS493,AB,WT/DS493/AB/R,original,2019-09-30,adopted,Ukraine - Ammonium Nitrate,ADA,AD,Russian Federation,Ukraine,
+DS493_PANEL_2019,DS493,PANEL,WT/DS493/R,original,2019-09-30,adopted,Ukraine - Ammonium Nitrate,ADA,AD,Russian Federation,Ukraine,
+DS494_PANEL_2020,DS494,PANEL,WT/DS494/R,original,2020-07-24,circulated,,ADA,AD,Russian Federation,European Union,
+DS496_AB_2018,DS496,AB,WT/DS496/AB/R,original,2018-08-27,adopted,Indonesia - Iron or Steel Products,SA,SG,Viet Nam,Indonesia,DS490
+DS496_PANEL_2018,DS496,PANEL,WT/DS496/R,original,2018-08-27,adopted,Indonesia - Iron or Steel Products,SA,SG,Viet Nam,Indonesia,DS490
+DS497_AB_2019,DS497,AB,WT/DS497/AB/R,original,2019-01-11,adopted,Brazil - Taxation,SCM,,Japan,Brazil,DS472
+DS497_PANEL_2019,DS497,PANEL,WT/DS497/R,original,2019-01-11,adopted,Brazil - Taxation,SCM,,Japan,Brazil,DS472
+DS504_AB_2019,DS504,AB,WT/DS504/AB/R,original,2019-09-30,adopted,Korea - Pneumatic Valves (Japan),ADA,AD,Japan,"Korea, Republic of",
+DS504_PANEL_2019,DS504,PANEL,WT/DS504/R,original,2019-09-30,adopted,Korea - Pneumatic Valves (Japan),ADA,AD,Japan,"Korea, Republic of",
+DS505_AB_2020,DS505,AB,WT/DS505/AB/R,original,2020-03-05,adopted,US - Supercalendered Paper,SCM,CVD,Canada,United States,
+DS505_PANEL_2020,DS505,PANEL,WT/DS505/R,original,2020-03-05,adopted,US - Supercalendered Paper,SCM,CVD,Canada,United States,
+DS510_PANEL_2019,DS510,PANEL,WT/DS510/R,original,2019-06-27,circulated,US - Renewable Energy,SCM,,India,United States,
+DS513_AB_2020,DS513,AB,WT/DS513/AB/R,original,2020-01-08,adopted,Morocco - Hot-Rolled Steel (Turkey),ADA,AD,Turkey,Morocco,
+DS513_PANEL_2020,DS513,PANEL,WT/DS513/R,original,2020-01-08,adopted,Morocco - Hot-Rolled Steel (Turkey),ADA,AD,Turkey,Morocco,
+DS518_PANEL_2018,DS518,PANEL,WT/DS518/R,original,2018-11-06,circulated,India - Iron and Steel Products,SA,,Japan,India,
+DS523_PANEL_2018,DS523,PANEL,WT/DS523/R,original,2018-12-18,circulated,US - Pipes and Tubes (Turkey),SCM,CVD,Turkey,United States,
+DS529_PANEL_2020,DS529,PANEL,WT/DS529/R,original,2020-01-28,adopted,Australia - Anti-Dumping Measures on Paper,ADA,AD,Indonesia,Australia,
+DS533_PANEL_2020,DS533,PANEL,WT/DS533/R,original,2020-08-24,circulated,,SCM,CVD,Canada,United States,
+DS534_PANEL_2019,DS534,PANEL,WT/DS534/R,original,2019-04-09,circulated,US - Differential Pricing Methodology,ADA,AD,Canada,United States,
+DS536_PANEL_2025,DS536,PANEL,WT/DS536/R,original,2025-02-05,circulated,US - Fish Fillets (Viet Nam),ADA,AD,Viet Nam,United States,
+DS538_PANEL_2021,DS538,PANEL,WT/DS538/R,original,2021-01-18,circulated,,ADA,AD,United Arab Emirates,Pakistan,
+DS539_PANEL_2021,DS539,PANEL,WT/DS539/R,original,2021-01-21,circulated,,ADA|SCM,AD|CVD,"Korea, Republic of",United States,
+DS541_PANEL_2019,DS541,PANEL,WT/DS541/R,original,2019-10-31,circulated,India - Export Related Measures,SCM,,United States,India,
+DS544_PANEL_,DS544,PANEL,WT/DS544/R,original,,circulated,US - Steel and Aluminium Products (China),SA,,China,United States,
+DS544_PANEL_2022,DS544,PANEL,WT/DS544/R,original,2022-12-09,circulated,US - Steel and Aluminium Products (China),SA,,China,United States,
+DS546_PANEL_2023,DS546,PANEL,WT/DS546/R,original,2023-04-28,adopted,US - Safeguard Measure on Washers,SA,SG,"Korea, Republic of",United States,
+DS547_PANEL_2023,DS547,PANEL,WT/DS547/R,original,2023-08-08,circulated,US - Steel and Aluminium Products (India),SA,,India,United States,
+DS550_PANEL_2019,DS550,PANEL,WT/DS550/R,original,2019-07-11,circulated,US - Steel and Aluminium Products (Canada),SA,,Canada,United States,
+DS551_PANEL_2019,DS551,PANEL,WT/DS551/R,original,2019-07-11,circulated,,SA,,Mexico,United States,
+DS552_PANEL_2022,DS552,PANEL,WT/DS552/R,original,2022-12-09,circulated,US - Steel and Aluminium Products (Norway),SA,,Norway,United States,
+DS553_PANEL_2020,DS553,PANEL,WT/DS553/R,original,2020-11-30,circulated,,ADA,AD,Japan,"Korea, Republic of",
+DS556_PANEL_2022,DS556,PANEL,WT/DS556/R,original,2022-12-09,circulated,US - Steel and Aluminium Products (Switzerland),SA,,Switzerland,United States,
+DS562_PANEL_2021,DS562,PANEL,WT/DS562/R,original,2021-09-02,circulated,,SA,SG,China,United States,
+DS564_PANEL_2022,DS564,PANEL,WT/DS564/R,original,2022-12-09,circulated,US - Steel and Aluminium Products (Turkey),SA,,Turkey,United States,
+DS567_PANEL_2020,DS567,PANEL,WT/DS567/R,original,2020-06-16,circulated,IPRs,ADA,,Qatar,"Saudi Arabia, Kingdom of",
+DS577_PANEL_2021,DS577,PANEL,WT/DS577/R,original,2021-12-20,adopted,US - Ripe Olives from Spain,SCM,AD|CVD,European Union,United States,
+DS578_PANEL_2021,DS578,PANEL,WT/DS578/R,original,2021-07-27,circulated,,ADA,AD,Tunisia,Morocco,
+DS580_PANEL_,DS580,PANEL,WT/DS580/R,original,,circulated,India - Sugar and Sugarcane (Australia),SCM,,Australia,India,
+DS580_PANEL_2021,DS580,PANEL,WT/DS580/R,original,2021-12-14,circulated,India - Sugar and Sugarcane (Australia),SCM,,Australia,India,
+DS581_PANEL_2021,DS581,PANEL,WT/DS581/R,original,2021-12-14,circulated,,SCM,,Guatemala,India,
+DS593_PANEL_2025,DS593,PANEL,WT/DS593/R,original,2025-02-24,adopted,,SCM,,Indonesia,European Union,
+DS595_PANEL_2022,DS595,PANEL,WT/DS595/R,original,2022-05-31,adopted,,SA,SG,Turkey,European Union,
+DS598_PANEL_2023,DS598,PANEL,WT/DS598/R,original,2023-08-24,circulated,,ADA|SCM,AD|CVD,Australia,China,
+DS600_PANEL_2024,DS600,PANEL,WT/DS600/R,original,2024-04-26,adopted,,SCM,,Malaysia,European Union; France; Lithuania,
+DS602_PANEL_2024,DS602,PANEL,WT/DS602/R,original,2024-04-19,circulated,China - AD/CVD on Wine (Australia),ADA,AD|CVD,Australia,China,
+DS605_PANEL_2023,DS605,PANEL,WT/DS605/R,original,2023-07-27,circulated,,ADA,AD,Costa Rica,Dominican Republic,

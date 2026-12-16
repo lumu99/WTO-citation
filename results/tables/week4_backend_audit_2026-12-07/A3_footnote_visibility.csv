@@ -1,0 +1,9 @@
+split,is_footnote,span_in_window,n
+test,False,True,26
+test,True,False,20
+train,False,False,5
+train,False,True,108
+train,True,False,118
+train,True,True,5
+val,False,True,27
+val,True,False,32

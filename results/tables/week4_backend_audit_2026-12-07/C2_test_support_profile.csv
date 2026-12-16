@@ -1,0 +1,6 @@
+label,support_test46,scorable,f1_first_row,note
+ADOPT,36,True,0.6461538461538462,
+DISTINGUISH,0,False,,no positive example; F1 undefined and must not be reported
+DEPART,0,False,,no positive example; F1 undefined and must not be reported
+RECITE,4,True,0.0,
+NEUTRAL,6,True,0.09090909090909091,

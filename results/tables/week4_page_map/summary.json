@@ -1,0 +1,240 @@
+{
+  "docs": {
+    "DS344_PANEL_2008": {
+      "paras": 137,
+      "paras_found": 137,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 52,
+      "fns_found": 52,
+      "fns_missing": 0
+    },
+    "DS344_AB_2008": {
+      "paras": 173,
+      "paras_found": 173,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 37,
+      "fns_found": 37,
+      "fns_missing": 0
+    },
+    "DS350_PANEL_2009": {
+      "paras": 240,
+      "paras_found": 240,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 47,
+      "fns_found": 46,
+      "fns_missing": 1
+    },
+    "DS141_AB_2001": {
+      "paras": 93,
+      "paras_found": 93,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 31,
+      "fns_found": 31,
+      "fns_missing": 0
+    },
+    "DS184_AB_2001": {
+      "paras": 247,
+      "paras_found": 247,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 58,
+      "fns_found": 55,
+      "fns_missing": 3
+    },
+    "DS397_AB_2011": {
+      "paras": 651,
+      "paras_found": 651,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 80,
+      "fns_found": 80,
+      "fns_missing": 0
+    },
+    "DS397_PANEL_2011": {
+      "paras": 226,
+      "paras_found": 226,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 79,
+      "fns_found": 79,
+      "fns_missing": 0
+    },
+    "DS471_AB_2017": {
+      "paras": 215,
+      "paras_found": 215,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 450,
+      "fns_found": 450,
+      "fns_missing": 0
+    },
+    "DS471_PANEL_2017": {
+      "paras": 519,
+      "paras_found": 519,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 774,
+      "fns_found": 774,
+      "fns_missing": 0
+    },
+    "DS212_PANEL_2003": {
+      "paras": 374,
+      "paras_found": 374,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 128,
+      "fns_found": 125,
+      "fns_missing": 3
+    },
+    "DS336_AB_2007": {
+      "paras": 293,
+      "paras_found": 293,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 62,
+      "fns_found": 60,
+      "fns_missing": 2
+    },
+    "DS336_PANEL_2007": {
+      "paras": 372,
+      "paras_found": 372,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 35,
+      "fns_found": 35,
+      "fns_missing": 0
+    },
+    "DS437_AB_2015": {
+      "paras": 415,
+      "paras_found": 415,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 727,
+      "fns_found": 727,
+      "fns_missing": 0
+    },
+    "DS437_PANEL_2015": {
+      "paras": 485,
+      "paras_found": 485,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 460,
+      "fns_found": 460,
+      "fns_missing": 0
+    },
+    "DS523_PANEL_2018": {
+      "paras": 369,
+      "paras_found": 369,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 494,
+      "fns_found": 494,
+      "fns_missing": 0
+    },
+    "DS213_PANEL_2002": {
+      "paras": 376,
+      "paras_found": 376,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 43,
+      "fns_found": 43,
+      "fns_missing": 0
+    },
+    "DS121_AB_2000": {
+      "paras": 160,
+      "paras_found": 160,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 57,
+      "fns_found": 56,
+      "fns_missing": 1
+    },
+    "DS98_AB_2000": {
+      "paras": 157,
+      "paras_found": 157,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 54,
+      "fns_found": 54,
+      "fns_missing": 0
+    },
+    "DS202_AB_2002": {
+      "paras": 274,
+      "paras_found": 274,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 5,
+      "fns_found": 5,
+      "fns_missing": 0
+    },
+    "DS166_AB_2001": {
+      "paras": 193,
+      "paras_found": 193,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 52,
+      "fns_found": 50,
+      "fns_missing": 2
+    },
+    "DS468_PANEL_2015": {
+      "paras": 642,
+      "paras_found": 642,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 533,
+      "fns_found": 525,
+      "fns_missing": 8
+    },
+    "DS546_PANEL_2023": {
+      "paras": 310,
+      "paras_found": 310,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 225,
+      "fns_found": 225,
+      "fns_missing": 0
+    },
+    "DS379_AB_2011": {
+      "paras": 635,
+      "paras_found": 635,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 56,
+      "fns_found": 56,
+      "fns_missing": 0
+    },
+    "DS449_PANEL_2014": {
+      "paras": 550,
+      "paras_found": 549,
+      "paras_partial": 0,
+      "paras_missing": 1,
+      "fns": 547,
+      "fns_found": 536,
+      "fns_missing": 11
+    },
+    "DS464_PANEL_2016": {
+      "paras": 511,
+      "paras_found": 511,
+      "paras_partial": 0,
+      "paras_missing": 0,
+      "fns": 453,
+      "fns_found": 446,
+      "fns_missing": 7
+    }
+  },
+  "total_paras": 8617,
+  "total_paras_found": 8616,
+  "total_paras_missing": 1,
+  "total_fns": 5539,
+  "total_fns_found": 5501,
+  "total_fns_missing": 38,
+  "fn_with_printed_page": 5501,
+  "para_map_rows": 8617,
+  "fn_map_rows": 5539,
+  "output_para_map": "data\\parsed\\para_page_map_v1.csv",
+  "output_fn_map": "data\\parsed\\fn_page_map_v1.csv"
+}
